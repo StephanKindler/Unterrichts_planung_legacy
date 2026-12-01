@@ -1,0 +1,4288 @@
+{
+  "settings": {
+    "school": "Goethe-Gymnasium Karlsruhe",
+    "teacher": "Kindler",
+    "schoolYear": "2026/2027",
+    "startMondayDate": "2026-09-14",
+    "totalWeeks": 36,
+    "weekDates": {
+      "1": "14.09. – 18.09.",
+      "2": "21.09. – 25.09.",
+      "3": "28.09. – 02.10.",
+      "4": "05.10. – 09.10.",
+      "5": "12.10. – 16.10.",
+      "6": "19.10. – 23.10.",
+      "7": "02.11. – 06.11.",
+      "8": "09.11. – 13.11.",
+      "9": "16.11. – 20.11.",
+      "10": "23.11. – 27.11.",
+      "11": "30.11. – 04.12.",
+      "12": "07.12. – 11.12.",
+      "13": "14.12. – 18.12.",
+      "14": "04.01. – 08.01.",
+      "15": "11.01. – 15.01.",
+      "16": "18.01. – 22.01.",
+      "17": "25.01. – 29.01.",
+      "18": "01.02. – 05.02.",
+      "19": "08.02. – 12.02.",
+      "20": "22.02. – 26.02.",
+      "21": "01.03. – 05.03.",
+      "22": "08.03. – 12.03.",
+      "23": "15.03. – 19.03.",
+      "24": "22.03. – 26.03.",
+      "25": "12.04. – 16.04.",
+      "26": "19.04. – 23.04.",
+      "27": "26.04. – 30.04.",
+      "28": "03.05. – 07.05.",
+      "29": "10.05. – 14.05.",
+      "30": "17.05. – 21.05.",
+      "31": "07.06. – 11.06.",
+      "32": "14.06. – 18.06.",
+      "33": "21.06. – 25.06.",
+      "34": "28.06. – 02.07.",
+      "35": "05.07. – 09.07.",
+      "36": "12.07. – 16.07."
+    },
+    "holidays": [
+      {
+        "id": "h-herbst",
+        "afterWeek": 6,
+        "title": "Herbstferien",
+        "dates": "26.10. – 30.10."
+      },
+      {
+        "id": "h-weihnachten",
+        "afterWeek": 13,
+        "title": "Weihnachtsferien",
+        "dates": "23.12. – 08.01."
+      },
+      {
+        "id": "h-fasching",
+        "afterWeek": 19,
+        "title": "Faschingsferien",
+        "dates": "08.02. – 12.02."
+      },
+      {
+        "id": "h-ostern",
+        "afterWeek": 24,
+        "title": "Osterferien",
+        "dates": "24.03. – 02.04."
+      },
+      {
+        "id": "h-pfingsten",
+        "afterWeek": 30,
+        "title": "Pfingstferien",
+        "dates": "17.05. – 28.05."
+      },
+      {
+        "id": "h-sommer",
+        "afterWeek": 36,
+        "title": "Sommerferien",
+        "dates": "ab 28.07."
+      }
+    ],
+    "globalYellowDays": {
+      "3": [],
+      "12": [],
+      "14": [],
+      "25": [],
+      "27": [
+        4
+      ],
+      "29": [
+        4,
+        3
+      ],
+      "30": [
+        1,
+        0
+      ]
+    }
+  },
+  "courses": [
+    {
+      "id": "ch-lf-j2",
+      "name": "Chemie LF J2",
+      "subject": "Chemie",
+      "enabledCompSectionIds": [
+        "ch-lf-341",
+        "ch-lf-342",
+        "ch-lf-343",
+        "ch-lf-344",
+        "ch-lf-345",
+        "ch-lf-346",
+        "ch-lf-347",
+        "ch-lf-348"
+      ],
+      "grade": "J2 (Leistungsfach)",
+      "weekdayHours": [
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "weekOverrides": {
+        "3": {
+          "classAbsentDays": []
+        },
+        "5": {
+          "fullWeekEvent": null
+        },
+        "7": {
+          "fullWeekEvent": null
+        },
+        "12": {
+          "classAbsentDays": []
+        },
+        "25": {
+          "classAbsentDays": [
+            4,
+            3
+          ]
+        },
+        "26": {
+          "classAbsentDays": [
+            1,
+            0
+          ]
+        },
+        "29": {
+          "classAbsentDays": []
+        },
+        "30": {
+          "classAbsentDays": []
+        },
+        "34": {
+          "classAbsentDays": [
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        },
+        "35": {
+          "classAbsentDays": [
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        },
+        "36": {
+          "classAbsentDays": [
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      "blocks": [
+        {
+          "id": "lf-b1",
+          "title": "Orga + Wdh.",
+          "type": "unit",
+          "color": "green",
+          "totalHours": 5,
+          "startWeek": 1,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "Organisation, Abiturvorgaben & Sicherheitsbelehrung",
+              "hint": "Laborordnung",
+              "competencies": []
+            },
+            {
+              "title": "Wiederholung Grundlagen Organische Chemie (OC)",
+              "hint": "Funktionelle Gruppen & Mechanismen",
+              "competencies": []
+            }
+          ]
+        },
+        {
+          "id": "lf-b2",
+          "title": "Fette",
+          "type": "unit",
+          "color": "sky",
+          "totalHours": 15,
+          "startWeek": 2,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [
+            "LF-3.4.4-11",
+            "LF-3.4.4-12",
+            "LF-3.4.4-13"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Aufbau und Eigenschaften von Fetten (Triacylglycerine)",
+              "hint": "SÜ: Löslichkeit & Fettfleckprobe",
+              "competencies": [
+                "LF-3.4.4-11",
+                "LF-3.4.4-12"
+              ]
+            },
+            {
+              "title": "Gesättigte und ungesättigte Fettsäuren (cis/trans)",
+              "hint": "Schmelzbereiche erklären",
+              "competencies": [
+                "LF-3.4.4-11",
+                "LF-3.4.4-12"
+              ]
+            },
+            {
+              "title": "Nachweis ungesättigter Fettsäurereste (Elektrophile Addition)",
+              "hint": "SÜ: Entfärbung von Bromwasser / Iodzahl",
+              "competencies": [
+                "LF-3.4.4-12"
+              ]
+            },
+            {
+              "title": "Alkalische Esterhydrolyse (Verseifung) & Tenside",
+              "hint": "SÜ: Seifenherstellung im Labor",
+              "competencies": [
+                "LF-3.4.4-12"
+              ]
+            },
+            {
+              "title": "Fette als Energiespeicher im Vergleich",
+              "hint": "GFS: Fetthärtung & Margarine",
+              "competencies": [
+                "LF-3.4.4-13"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lf-b3",
+          "title": "Kohlenhydrate",
+          "type": "unit",
+          "color": "orange",
+          "totalHours": 25,
+          "startWeek": 5,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [
+            "LF-3.4.4-1",
+            "LF-3.4.4-2",
+            "LF-3.4.4-3",
+            "LF-3.4.4-4",
+            "LF-3.4.4-5",
+            "LF-3.4.4-7",
+            "LF-3.4.4-6",
+            "LF-3.4.4-8",
+            "LF-3.4.4-9",
+            "LF-3.4.4-10"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Chiralität, Enantiomere",
+              "hint": "LD: Polarimetrie von Glucose",
+              "competencies": [
+                "LF-3.4.4-1"
+              ]
+            },
+            {
+              "title": "Monosaccharide in der Fischer-Projektion (D/L, Aldosen/Ketosen)",
+              "hint": "Molekülbaukasten",
+              "competencies": [
+                "LF-3.4.4-2",
+                "LF-3.4.4-3"
+              ]
+            },
+            {
+              "title": "Halbacetalbildung & Haworth-Projektion (α/β-Glucose)",
+              "hint": "Mutarotation",
+              "competencies": [
+                "LF-3.4.4-4"
+              ]
+            },
+            {
+              "title": "Nachweisreaktionen reduzierender Zucker",
+              "hint": "SÜ: Fehling-, Benedict-, Tollens-Probe & GOD-Test",
+              "competencies": [
+                "LF-3.4.4-5"
+              ]
+            },
+            {
+              "title": "Disaccharide (Maltose, Saccharose) & glycosidische Bindung",
+              "hint": "SÜ: Inversion von Saccharose",
+              "competencies": [
+                "LF-3.4.4-7"
+              ]
+            },
+            {
+              "title": "Polysaccharide: Stärke (Amylose/Amylopektin) und Cellulose",
+              "hint": "SÜ: Iod-Stärke-Reaktion",
+              "competencies": [
+                "LF-3.4.4-7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lf-b4",
+          "title": "Aromaten",
+          "type": "unit",
+          "color": "pink",
+          "totalHours": 10,
+          "startWeek": 13,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [
+            "LF-3.4.5-1",
+            "LF-3.4.5-2",
+            "LF-3.4.5-3",
+            "LF-3.4.5-4",
+            "LF-3.4.5-5"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Benzen: Struktur, delokalisierte Elektronen & Mesomerieenergie",
+              "hint": "Hydrierwärmen-Vergleich",
+              "competencies": [
+                "LF-3.4.5-3",
+                "LF-3.4.5-1"
+              ]
+            },
+            {
+              "title": "Mechanismus der Elektrophilen Substitution (SE) am Aromaten",
+              "hint": "Bromierung & Nitrierung",
+              "competencies": [
+                "LF-3.4.5-4"
+              ]
+            },
+            {
+              "title": "Substitutionsreaktionen",
+              "hint": "",
+              "competencies": [
+                "LF-3.4.5-5"
+              ]
+            },
+            {
+              "title": "Expositions-Risiko-Beziehung",
+              "hint": "",
+              "competencies": [
+                "LF-3.4.5-2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "blk-1793449290637",
+          "title": "Klausur",
+          "type": "exam",
+          "color": "exam",
+          "totalHours": 2,
+          "startWeek": 7,
+          "startDayIdx": 1,
+          "locked": true,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "Fette und Kohlenhydrate",
+              "hint": "",
+              "competencies": []
+            }
+          ]
+        },
+        {
+          "id": "blk-1793457172710",
+          "title": "Klausur 6",
+          "type": "exam",
+          "color": "exam",
+          "totalHours": 2,
+          "startWeek": 13,
+          "startDayIdx": 0,
+          "locked": true,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "Kohlenhydrate und Proteine",
+              "hint": "",
+              "competencies": []
+            }
+          ]
+        },
+        {
+          "id": "blk-1793460721891",
+          "title": "Schriftliches Abitur",
+          "type": "exam",
+          "color": "exam",
+          "totalHours": 1,
+          "startWeek": 26,
+          "startDayIdx": 2,
+          "locked": true,
+          "competencies": [],
+          "defaultTopics": []
+        },
+        {
+          "id": "blk-1793462239778",
+          "title": "Proteine",
+          "type": "unit",
+          "color": "teal",
+          "totalHours": 10,
+          "startWeek": 10,
+          "startDayIdx": 1,
+          "locked": false,
+          "competencies": [
+            "LF-3.4.4-14",
+            "LF-3.4.4-15",
+            "LF-3.4.4-16",
+            "LF-3.4.4-17",
+            "LF-3.4.4-18",
+            "LF-3.4.4-19"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Aminsäuren: Struktur",
+              "hint": "Zwitterionenstruktur, isoelektrischer Punkt",
+              "competencies": [
+                "LF-3.4.4-14",
+                "LF-3.4.4-18"
+              ]
+            },
+            {
+              "title": "Peptidbindung",
+              "hint": "",
+              "competencies": [
+                "LF-3.4.4-15"
+              ]
+            },
+            {
+              "title": "Proteinstruktur",
+              "hint": "Primär-, Sekundär-, Tertiär- und Quartär-Strukturen",
+              "competencies": [
+                "LF-3.4.4-18"
+              ]
+            },
+            {
+              "title": "Nachweisreaktionen Proteine",
+              "hint": "SÜ: Ninhydrin-Reaktion & DC",
+              "competencies": [
+                "LF-3.4.4-16",
+                "LF-3.4.4-17"
+              ]
+            },
+            {
+              "title": "Denaturierung von Proteinen",
+              "hint": "SÜ: Biuret-Reaktion & Denaturierung",
+              "competencies": [
+                "LF-3.4.4-19"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "blk-1793462735872",
+          "title": "Wiederholung vor dem Abi",
+          "type": "unit",
+          "color": "olive",
+          "totalHours": 15,
+          "startWeek": 23,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "",
+              "hint": "",
+              "competencies": []
+            }
+          ]
+        },
+        {
+          "id": "blk-1793462814795",
+          "title": "Kunststoffe",
+          "type": "unit",
+          "color": "orange",
+          "totalHours": 15,
+          "startWeek": 13,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [
+            "LF-3.4.6-9",
+            "LF-3.4.6-8",
+            "LF-3.4.6-7",
+            "LF-3.4.6-6",
+            "LF-3.4.6-5",
+            "LF-3.4.6-4",
+            "LF-3.4.6-3",
+            "LF-3.4.6-2",
+            "LF-3.4.6-1"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Klassifizierung von Kunststoffen: Thermoplaste, Duromere, Elastomere",
+              "hint": "SÜ: Thermisches Verhalten",
+              "competencies": []
+            },
+            {
+              "title": "Radikalische Polymerisation, Polykondensation & Polyaddition",
+              "hint": "LD: Nylonseiltrick | SÜ: Polystyrol",
+              "competencies": []
+            }
+          ]
+        }
+      ],
+      "hourDetails": {
+        "2-0": {
+          "competencies": [
+            "LF-3.4.4-11",
+            "LF-3.4.4-12"
+          ]
+        },
+        "7-2": {
+          "topic": "Klausur: Fette und Einfachzucker"
+        },
+        "7-3": {
+          "topic": "Klausur: Fette und Einfachzucker"
+        },
+        "12-1": {
+          "topic": "",
+          "competencies": []
+        },
+        "12-0": {
+          "topic": "",
+          "competencies": []
+        },
+        "11-4": {
+          "topic": "",
+          "competencies": []
+        },
+        "11-3": {
+          "topic": "",
+          "competencies": []
+        },
+        "11-2": {
+          "topic": "",
+          "competencies": []
+        },
+        "11-1": {
+          "topic": "",
+          "competencies": []
+        },
+        "11-0": {
+          "topic": "",
+          "competencies": []
+        },
+        "10-4": {
+          "topic": "",
+          "competencies": []
+        },
+        "10-3": {
+          "topic": "",
+          "competencies": []
+        },
+        "10-2": {
+          "topic": "",
+          "competencies": []
+        },
+        "10-1": {
+          "topic": "",
+          "competencies": []
+        },
+        "10-0": {
+          "topic": "",
+          "competencies": []
+        },
+        "9-4": {
+          "topic": "",
+          "competencies": []
+        },
+        "9-3": {
+          "topic": "",
+          "competencies": []
+        },
+        "9-2": {
+          "topic": "",
+          "competencies": []
+        },
+        "9-1": {
+          "topic": "",
+          "competencies": []
+        },
+        "9-0": {
+          "topic": "",
+          "hint": "",
+          "competencies": []
+        },
+        "8-4": {
+          "topic": "",
+          "hint": "",
+          "competencies": []
+        },
+        "8-3": {
+          "topic": "Polysaccharide: Stärke (Amylose/Amylopektin) und Cellulose",
+          "hint": "",
+          "competencies": []
+        },
+        "8-2": {
+          "topic": "Polysaccharide: Stärke (Amylose/Amylopektin) und Cellulose",
+          "hint": "",
+          "competencies": [
+            "LF-3.4.4-7"
+          ]
+        },
+        "8-1": {
+          "topic": "Disaccharide (Maltose, Saccharose) & glycosidische Bindung",
+          "hint": "",
+          "competencies": [
+            "LF-3.4.4-7",
+            "LF-3.4.4-5"
+          ]
+        },
+        "8-0": {
+          "topic": "Disaccharide (Maltose, Saccharose) & glycosidische Bindung",
+          "hint": "",
+          "competencies": [
+            "LF-3.4.4-7",
+            "LF-3.4.4-5"
+          ]
+        },
+        "7-4": {
+          "topic": "Wiederholung der Keto-Enol-Tautomerie",
+          "hint": "",
+          "competencies": []
+        },
+        "6-3": {
+          "topic": ""
+        },
+        "6-4": {
+          "topic": ""
+        },
+        "7-0": {
+          "topic": ""
+        },
+        "7-1": {
+          "topic": ""
+        },
+        "13-0": {
+          "topic": "Kohlenhydrate und Proteine"
+        },
+        "13-1": {
+          "topic": "Kohlenhydrate und Proteine"
+        }
+      },
+      "manualCompetencies": [
+        "LF-3.4.4-1",
+        "LF-3.4.4-2",
+        "LF-3.4.4-3",
+        "LF-3.4.4-4",
+        "LF-3.4.4-6",
+        "LF-3.4.4-11",
+        "LF-3.4.4-12",
+        "LF-3.4.4-13",
+        "LF-3.4.3-16",
+        "LF-3.4.3-15",
+        "LF-3.4.3-14",
+        "LF-3.4.3-12",
+        "LF-3.4.3-11",
+        "LF-3.4.3-10",
+        "LF-3.4.3-9",
+        "LF-3.4.3-8",
+        "LF-3.4.3-7",
+        "LF-3.4.3-6",
+        "LF-3.4.3-5",
+        "LF-3.4.3-4",
+        "LF-3.4.3-3",
+        "LF-3.4.3-2",
+        "LF-3.4.3-1",
+        "LF-3.4.2-11",
+        "LF-3.4.2-10",
+        "LF-3.4.2-9",
+        "LF-3.4.2-8",
+        "LF-3.4.2-7",
+        "LF-3.4.2-6",
+        "LF-3.4.2-5",
+        "LF-3.4.2-4",
+        "LF-3.4.2-3",
+        "LF-3.4.2-2",
+        "LF-3.4.2-1",
+        "LF-3.4.1-7",
+        "LF-3.4.1-6",
+        "LF-3.4.1-5",
+        "LF-3.4.1-4",
+        "LF-3.4.1-3",
+        "LF-3.4.1-1",
+        "LF-3.4.1-2",
+        "LF-3.4.7-1",
+        "LF-3.4.7-2",
+        "LF-3.4.7-3",
+        "LF-3.4.7-4",
+        "LF-3.4.7-5",
+        "LF-3.4.7-6",
+        "LF-3.4.7-7",
+        "LF-3.4.7-8",
+        "LF-3.4.7-9",
+        "LF-3.4.7-10",
+        "LF-3.4.7-11",
+        "LF-3.4.7-12",
+        "LF-3.4.7-13",
+        "LF-3.4.7-15",
+        "LF-3.4.7-14",
+        "LF-3.4.1-8"
+      ]
+    },
+    {
+      "id": "m-kl10",
+      "name": "Mathematik Kl. 10",
+      "subject": "Mathematik",
+      "enabledCompSectionIds": [
+        "m-910-331",
+        "m-910-333",
+        "m-910-334",
+        "m-910-335",
+        "bp-mathematik-1793466811284-0",
+        "bp-mathematik-1793466811284-1",
+        "bp-mathematik-1793466811284-2",
+        "bp-mathematik-1793466811284-3",
+        "bp-mathematik-1793466811284-4",
+        "bp-mathematik-1793466811284-5",
+        "bp-mathematik-1793466811284-6",
+        "bp-mathematik-1793466811284-7",
+        "bp-mathematik-1793466811284-8",
+        "bp-mathematik-1793466811284-9",
+        "bp-mathematik-1793466811284-10",
+        "bp-mathematik-1793466811284-11",
+        "bp-mathematik-1793466811284-12",
+        "bp-mathematik-1793466811284-13",
+        "bp-mathematik-1793466811284-14",
+        "bp-mathematik-1793466811284-15",
+        "bp-mathematik-1793466811284-16",
+        "bp-mathematik-1793466811284-17",
+        "bp-mathematik-1793466811284-18",
+        "bp-mathematik-1793466811284-19",
+        "bp-mathematik-1793466811284-20",
+        "bp-mathematik-1793466811284-21",
+        "bp-mathematik-1793466811284-22",
+        "bp-mathematik-1793466811284-23",
+        "bp-mathematik-1793466811284-24",
+        "bp-mathematik-1793466811284-25",
+        "bp-mathematik-1793466811284-26",
+        "bp-mathematik-1793466811284-27",
+        "bp-mathematik-1793466811284-28",
+        "bp-mathematik-1793466811284-29",
+        "bp-mathematik-1793466811284-30",
+        "bp-mathematik-1793466811284-31",
+        "bp-mathematik-1793466811284-32",
+        "bp-mathematik-1793466811284-33",
+        "bp-mathematik-1793466811284-34",
+        "bp-mathematik-1793466811284-35",
+        "bp-mathematik-1793466811284-36",
+        "bp-mathematik-1793466811284-37",
+        "bp-mathematik-1793466811284-38",
+        "bp-mathematik-1793466811284-39",
+        "bp-mathematik-1793466811285-40",
+        "bp-mathematik-1793466811285-41",
+        "bp-mathematik-1793466811285-42",
+        "bp-mathematik-1793466811285-43",
+        "bp-mathematik-1793466811285-44",
+        "bp-mathematik-1793466811285-45",
+        "bp-mathematik-1793466811285-46",
+        "bp-mathematik-1793466811285-47",
+        "bp-mathematik-1793466811285-48",
+        "bp-mathematik-1793466811285-49",
+        "bp-mathematik-1793466811285-50",
+        "bp-mathematik-1793466811285-51",
+        "bp-mathematik-1793466811285-52",
+        "bp-mathematik-1793466811285-53",
+        "bp-mathematik-1793466811285-54",
+        "bp-mathematik-1793466811285-55",
+        "bp-mathematik-1793466811285-56",
+        "bp-mathematik-1793466811285-57",
+        "bp-mathematik-1793466811285-58",
+        "bp-mathematik-1793466811285-59",
+        "bp-mathematik-1793466811285-60",
+        "bp-mathematik-1793466811285-61",
+        "bp-mathematik-1793466811285-62",
+        "bp-mathematik-1793466811285-63",
+        "bp-mathematik-1793466811285-64",
+        "bp-mathematik-1793466811285-65",
+        "bp-mathematik-1793466811285-66",
+        "bp-mathematik-1793466811285-67"
+      ],
+      "grade": "Klasse 10",
+      "weekdayHours": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "weekOverrides": {
+        "3": {
+          "classAbsentDays": []
+        }
+      },
+      "blocks": [
+        {
+          "id": "m10-b1",
+          "title": "Funktionaler Zusammenhang",
+          "type": "unit",
+          "color": "sky",
+          "totalHours": 22,
+          "startWeek": 1,
+          "startDayIdx": 1,
+          "locked": false,
+          "competencies": [
+            "M-3.3.4-6",
+            "M-3.3.4-7",
+            "M-3.3.1-8"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Verschieben und Strecken von Graphen",
+              "hint": "Lambacher Schweizer Kl. 10",
+              "competencies": [
+                "M-3.3.4-6"
+              ]
+            },
+            {
+              "title": "Ganzrationale Funktionen, Symmetrie & Nullstellen",
+              "hint": "GFS: Polynomdivision",
+              "competencies": [
+                "M-3.3.4-7",
+                "M-3.3.1-8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m10-ex1",
+          "title": "1. Klassenarbeit",
+          "type": "exam",
+          "color": "exam",
+          "totalHours": 1,
+          "startWeek": 8,
+          "startDayIdx": 4,
+          "locked": true,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "1. Klassenarbeit (Ganzrationale Funktionen)",
+              "hint": "90 Min.",
+              "competencies": []
+            }
+          ]
+        },
+        {
+          "id": "m10-b2",
+          "title": "Ableitung & Differenzialrechnung",
+          "type": "unit",
+          "color": "orange",
+          "totalHours": 22,
+          "startWeek": 7,
+          "startDayIdx": 1,
+          "locked": false,
+          "competencies": [
+            "M-3.3.4-15",
+            "M-3.3.1-12",
+            "M-3.3.4-18"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Differenzenquotient (x- und h-Methode) & Ableitungsfunktion",
+              "hint": "Beide Methoden behandeln",
+              "competencies": [
+                "M-3.3.4-15"
+              ]
+            },
+            {
+              "title": "Potenz-, Faktor-, Summenregel & Tangenten",
+              "hint": "GFS: Der Brennpunkt einer Parabel",
+              "competencies": [
+                "M-3.3.1-12",
+                "M-3.3.4-18"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m10-b3",
+          "title": "Vektoren – Geraden im Raum",
+          "type": "unit",
+          "color": "teal",
+          "totalHours": 20,
+          "startWeek": 15,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [
+            "M-3.3.1-11",
+            "M-3.3.3-8",
+            "M-3.3.3-11",
+            "M-3.3.3-13"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Punkte und Figuren im Raum, Rechnen mit Vektoren",
+              "hint": "3D-Koordinatensystem",
+              "competencies": [
+                "M-3.3.1-11",
+                "M-3.3.3-8"
+              ]
+            },
+            {
+              "title": "Geraden im Raum & gegenseitige Lage von Geraden",
+              "hint": "GFS: Kugelgeometrie",
+              "competencies": [
+                "M-3.3.3-11",
+                "M-3.3.3-13"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m10-b4",
+          "title": "Extremstellen und Wendestellen",
+          "type": "unit",
+          "color": "purple",
+          "totalHours": 22,
+          "startWeek": null,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [
+            "M-3.3.4-24"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Monotonie, lokale Extremstellen & Nachweis",
+              "hint": "VZW-Kriterium & 2. Ableitung",
+              "competencies": [
+                "M-3.3.4-24"
+              ]
+            },
+            {
+              "title": "Wendestellen, Kurvendiskussion & Sachzusammenhänge",
+              "hint": "GFS: Trassierungen",
+              "competencies": [
+                "M-3.3.4-24"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m10-b5",
+          "title": "Binomialverteilung",
+          "type": "unit",
+          "color": "pink",
+          "totalHours": 20,
+          "startWeek": null,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [
+            "M-3.3.5-2",
+            "M-3.3.5-9",
+            "M-3.3.5-15"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Bernoulli-Experimente, Binomialkoeffizient & Formel von Bernoulli",
+              "hint": "GFS: Das Pascal'sche Dreieck",
+              "competencies": [
+                "M-3.3.5-9"
+              ]
+            },
+            {
+              "title": "Kumulierte Wahrscheinlichkeiten, Erwartungswert & Standardabweichung",
+              "hint": "Histogramme mit GTR/CAS",
+              "competencies": [
+                "M-3.3.5-15"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m10-b6",
+          "title": "Trigonometrische Funktionen",
+          "type": "unit",
+          "color": "green",
+          "totalHours": 12,
+          "startWeek": null,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [
+            "M-3.3.4-6",
+            "M-3.3.1-12"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Sinus und Kosinus am Einheitskreis & Bogenmaß",
+              "hint": "Einheitskreis",
+              "competencies": [
+                "M-3.3.4-6"
+              ]
+            },
+            {
+              "title": "Allgemeine Sinusfunktion a·sin(b(x-c))+d & Ableitungen",
+              "hint": "GFS: Parametrisierte Kurven",
+              "competencies": [
+                "M-3.3.4-6",
+                "M-3.3.1-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "blk-1793460363355",
+          "title": "Orga",
+          "type": "unit",
+          "color": "grey",
+          "totalHours": 2,
+          "startWeek": 1,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "Thema 1",
+              "hint": "",
+              "competencies": []
+            }
+          ]
+        },
+        {
+          "id": "blk-1793460603902",
+          "title": "Wiederholung",
+          "type": "unit",
+          "color": "grey",
+          "totalHours": 2,
+          "startWeek": 7,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "Wiederholung ganzrationale Funktionen",
+              "hint": "",
+              "competencies": []
+            }
+          ]
+        }
+      ],
+      "hourDetails": {
+        "7-0": {
+          "topic": "Wiederholung & Übung zu ganzrationalen Funktionen"
+        },
+        "7-1": {
+          "topic": "Wiederholung & Übung zu ganzrationalen Funktionen"
+        }
+      }
+    },
+    {
+      "id": "course-1793461485614",
+      "name": "Mathematik Kl. 7",
+      "subject": "Mathematik",
+      "grade": "Klasse 7",
+      "enabledCompSectionIds": [
+        "bp-mathematik-1793466811284-9",
+        "bp-mathematik-1793466811284-10",
+        "bp-mathematik-1793466811284-11",
+        "bp-mathematik-1793466811284-12",
+        "bp-mathematik-1793466811284-13",
+        "bp-mathematik-1793466811284-14",
+        "bp-mathematik-1793466811284-15",
+        "bp-mathematik-1793466811284-16",
+        "bp-mathematik-1793466811284-17",
+        "bp-mathematik-1793466811284-18",
+        "bp-mathematik-1793466811284-19",
+        "bp-mathematik-1793466811284-20",
+        "bp-mathematik-1793466811284-21",
+        "bp-mathematik-1793466811284-22"
+      ],
+      "weekdayHours": [
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "weekOverrides": {},
+      "manualCompetencies": [],
+      "blocks": [
+        {
+          "id": "blk-1793461485614",
+          "title": "Orga + Einstieg",
+          "type": "unit",
+          "color": "green",
+          "totalHours": 4,
+          "startWeek": 1,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "Einführung & Jahresüberblick",
+              "hint": "",
+              "competencies": []
+            }
+          ]
+        },
+        {
+          "id": "unit-1",
+          "title": "Zahlterme & Terme mit einer Variablen",
+          "type": "unit",
+          "color": "sky",
+          "totalHours": 21,
+          "startWeek": 2,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [
+            "M-3.2.1-1",
+            "M-3.2.1-5",
+            "M-3.2.1-6",
+            "M-3.2.1-7",
+            "M-3.2.1-8",
+            "MA-12-1-284",
+            "MA-12-2-284",
+            "MA-12-3-284",
+            "MA-12-4-284",
+            "MA-12-5-284",
+            "MA-10-1-284"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Rechnen mit rationalen Zahlen & Zahlterme vereinfachen",
+              "hint": "Wiederholung Rechenregeln und Rechengesetze (Kommutativ-, Assoziativ-, Distributivgesetz)",
+              "competencies": [
+                "M-3.2.1-1",
+                "M-3.2.1-8"
+              ]
+            },
+            {
+              "title": "Terme mit einer Variablen & Zahlenfolgen",
+              "hint": "Situationen und Zahlenfolgen beschreiben, Termwerte durch Einsetzen berechnen",
+              "competencies": [
+                "M-3.2.1-5",
+                "M-3.2.1-6",
+                "M-3.2.1-7"
+              ]
+            },
+            {
+              "title": "Terme umformen (Addieren und Subtrahieren)",
+              "hint": "GFS-Hinweis: Gauß’sche Summenformel",
+              "competencies": [
+                "M-3.2.1-8",
+                "M-3.2.1-9"
+              ]
+            },
+            {
+              "title": "Vereinfachen von Produkten",
+              "hint": "Multiplizieren und Dividieren von Termen mit Variablen",
+              "competencies": [
+                "M-3.2.1-8",
+                "M-3.2.1-9"
+              ]
+            },
+            {
+              "title": "Distributivgesetz bei Termen",
+              "hint": "Ausmultiplizieren von Summen und Ausklammern",
+              "competencies": [
+                "M-3.2.1-8",
+                "M-3.2.1-9"
+              ]
+            },
+            {
+              "title": "Üben, Vertiefen & 1. Klassenarbeit",
+              "hint": "Vorbereitung, Durchführung und Nachbereitung der 1. KA",
+              "competencies": [
+                "M-3.2.1-1",
+                "M-3.2.1-5",
+                "M-3.2.1-6",
+                "M-3.2.1-7",
+                "M-3.2.1-8",
+                "M-3.2.1-9"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "unit-2",
+          "title": "Geometrische Figuren untersuchen – Geometrische Sätze",
+          "type": "unit",
+          "color": "green",
+          "totalHours": 10,
+          "startWeek": 21,
+          "startDayIdx": 2,
+          "locked": false,
+          "competencies": [
+            "M-3.2.3-1",
+            "M-3.2.3-2",
+            "M-3.2.3-3",
+            "M-3.2.3-4"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Scheitel-, Neben-, Stufen- und Wechselwinkel",
+              "hint": "Winkelweiten an Geradenkreuzungen und Parallelen erschließen",
+              "competencies": [
+                "M-3.2.3-1"
+              ]
+            },
+            {
+              "title": "Winkelsumme im Dreieck",
+              "hint": "Schülerexperiment (Abreißen/Falten der Dreiecksecken) und Begründung des Winkelsummensatzes",
+              "competencies": [
+                "M-3.2.3-2",
+                "M-3.2.3-3"
+              ]
+            },
+            {
+              "title": "Gleichschenkliges Dreieck & Basiswinkelsatz",
+              "hint": "Konstruktion mit Zirkel und Lineal; Basiswinkelsatz und dessen Kehrsatz anwenden",
+              "competencies": [
+                "M-3.2.3-3"
+              ]
+            },
+            {
+              "title": "Satz des Thales",
+              "hint": "Begründen und anwenden können; auf Orthogonalität schließen (DGS-Erkundung möglich)",
+              "competencies": [
+                "M-3.2.3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "unit-3",
+          "title": "Ortslinien – Konstruktion geometrischer Figuren",
+          "type": "unit",
+          "color": "green",
+          "totalHours": 12,
+          "startWeek": 11,
+          "startDayIdx": 1,
+          "locked": false,
+          "competencies": [
+            "M-3.2.3-5",
+            "M-3.2.3-6",
+            "M-3.2.3-7",
+            "M-3.2.3-8",
+            "M-3.2.3-9",
+            "M-3.2.3-10"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Konstruktion von Dreiecken & Lösungsvielfalt",
+              "hint": "Dreiecksungleichung, maßstäbliches Zeichnen, Anwendungsaufgaben",
+              "competencies": [
+                "M-3.2.3-5",
+                "M-3.2.3-6"
+              ]
+            },
+            {
+              "title": "Abstände und grundlegende Ortslinien",
+              "hint": "Kreislinie, Mittelparallele, Mittelsenkrechte und Winkelhalbierende (Zirkel/Lineal & DGS)",
+              "competencies": [
+                "M-3.2.3-7",
+                "M-3.2.3-8"
+              ]
+            },
+            {
+              "title": "Umkreis und Inkreis eines Dreiecks",
+              "hint": "GFS-Hinweis: Umkreis oder Inkreis eines Dreiecks als GFS möglich",
+              "competencies": [
+                "M-3.2.3-9"
+              ]
+            },
+            {
+              "title": "Tangenten an Kreise & Lösen geometrischer Probleme",
+              "hint": "Tangenten konstruieren; GFS-Hinweis: Schwerpunkt eines Dreiecks",
+              "competencies": [
+                "M-3.2.3-8",
+                "M-3.2.3-10"
+              ]
+            },
+            {
+              "title": "Üben, Vertiefen & 2. Klassenarbeit",
+              "hint": "Vorbereitung, Durchführung und Nachbereitung der 2. KA",
+              "competencies": [
+                "M-3.2.3-5",
+                "M-3.2.3-6",
+                "M-3.2.3-7",
+                "M-3.2.3-8",
+                "M-3.2.3-9",
+                "M-3.2.3-10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "unit-4",
+          "title": "Lineare Funktionen",
+          "type": "unit",
+          "color": "violet",
+          "totalHours": 18,
+          "startWeek": 8,
+          "startDayIdx": 1,
+          "locked": false,
+          "competencies": [
+            "M-3.2.4-1",
+            "M-3.2.4-2",
+            "M-3.2.4-3",
+            "M-3.2.4-4",
+            "M-3.2.4-5",
+            "M-3.2.4-6",
+            "M-3.2.4-7",
+            "M-3.2.4-8",
+            "M-3.2.4-9",
+            "MA-20-1-284",
+            "MA-20-2-284",
+            "MA-20-3-284",
+            "MA-20-4-284"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Graphen im Koordinatensystem & Darstellungswechsel",
+              "hint": "Zusammenhänge durch Tabellen, Gleichungen, Graphen oder Text darstellen",
+              "competencies": [
+                "M-3.2.4-1",
+                "M-3.2.4-2",
+                "M-3.2.4-3"
+              ]
+            },
+            {
+              "title": "Funktionen als eindeutige Zuordnungen",
+              "hint": "Eindeutige Zuordnungen (x-Werte zu y-Werten) von nicht eindeutigen unterscheiden",
+              "competencies": [
+                "M-3.2.4-5"
+              ]
+            },
+            {
+              "title": "Funktionen der Form f(x) = m·x, Proportionalität & Antiproportionalität",
+              "hint": "Proportionalität und Antiproportionalität in verschiedenen Darstellungsformen erkennen",
+              "competencies": [
+                "M-3.2.4-4",
+                "M-3.2.4-6"
+              ]
+            },
+            {
+              "title": "Lineare Funktionen (y = mx + c) & Änderungsrate",
+              "hint": "Steigungsdreiecke, Geradengleichung aus 2 Punkten; GFS-Hinweis: „Mit Graphen mogeln“",
+              "competencies": [
+                "M-3.2.4-6",
+                "M-3.2.4-7",
+                "M-3.2.4-8"
+              ]
+            },
+            {
+              "title": "Lagebeziehung zweier Geraden",
+              "hint": "Lagebeziehungen anhand der Funktionsgleichungen untersuchen",
+              "competencies": [
+                "M-3.2.4-9"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "unit-5",
+          "title": "Lineare Gleichungen",
+          "type": "unit",
+          "color": "rose",
+          "totalHours": 15,
+          "startWeek": 17,
+          "startDayIdx": 1,
+          "locked": false,
+          "competencies": [
+            "M-3.2.1-11",
+            "M-3.2.1-20",
+            "M-3.2.1-21",
+            "M-3.2.1-26",
+            "M-3.2.1-27",
+            "M-3.2.1-28",
+            "MA-15-1-284",
+            "MA-15-2-284"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Lösung einer Gleichung & Äquivalenzumformungen",
+              "hint": "Systematisches Probieren, Waagemodell und schrittweises Umformen",
+              "competencies": [
+                "M-3.2.1-20"
+              ]
+            },
+            {
+              "title": "Termumformungen bei linearen Gleichungen & Formeln auflösen",
+              "hint": "Formeln wie v = s/t auflösen, Lösungsvielfalt; GFS-Hinweis: „Zahlenzauberei“",
+              "competencies": [
+                "M-3.2.1-11",
+                "M-3.2.1-20",
+                "M-3.2.1-26"
+              ]
+            },
+            {
+              "title": "Geometrische Interpretation & Lineare Ungleichungen",
+              "hint": "Schnittproblem von Graphen; lineare Ungleichungen funktional und geometrisch lösen",
+              "competencies": [
+                "M-3.2.1-27",
+                "M-3.2.1-28"
+              ]
+            },
+            {
+              "title": "Lineare Gleichungssysteme (LGS) mit zwei Variablen",
+              "hint": "Lösung eines LGS rechnerisch und geometrisch als Schnittproblem bestimmen",
+              "competencies": [
+                "M-3.2.1-21",
+                "M-3.2.1-26",
+                "M-3.2.1-27"
+              ]
+            },
+            {
+              "title": "Üben, Vertiefen & 3. Klassenarbeit",
+              "hint": "Vorbereitung, Durchführung und Nachbereitung der 3. KA",
+              "competencies": [
+                "M-3.2.1-11",
+                "M-3.2.1-20",
+                "M-3.2.1-21",
+                "M-3.2.1-26",
+                "M-3.2.1-27",
+                "M-3.2.1-28"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "unit-6",
+          "title": "Prozentrechnung – Zinsrechnung",
+          "type": "unit",
+          "color": "cyan",
+          "totalHours": 15,
+          "startWeek": 25,
+          "startDayIdx": 2,
+          "locked": false,
+          "competencies": [
+            "M-3.2.1-2",
+            "M-3.2.1-3",
+            "M-3.2.1-4",
+            "MA-11-1-284",
+            "MA-11-2-284",
+            "MA-11-3-284"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Prozente visualisieren & Grundbegriffe",
+              "hint": "Prozentwert, Grundwert und Prozentsatz identifizieren und mit Prozentstreifen visualisieren",
+              "competencies": [
+                "M-3.2.1-2"
+              ]
+            },
+            {
+              "title": "Prozentsatz, Prozentwert und Grundwert berechnen",
+              "hint": "Bedeutung der „Promillegrenze“; GFS-Hinweis: Steigung in Prozent",
+              "competencies": [
+                "M-3.2.1-2"
+              ]
+            },
+            {
+              "title": "Zinsen und iterativ Zinseszinsen berechnen",
+              "hint": "Kapital, Zinssatz, Jahreszinsen und iterative Berechnung über mehrere Jahre",
+              "competencies": [
+                "M-3.2.1-3"
+              ]
+            },
+            {
+              "title": "Einsatz von Tabellenkalkulation (Zinssatz, Tilgung, Laufzeit)",
+              "hint": "Praktikum am PC/Tablet: Kredit, Tilgung/Sparrate und Laufzeit näherungsweise bestimmen",
+              "competencies": [
+                "M-3.2.1-4"
+              ]
+            },
+            {
+              "title": "Üben, Vertiefen & 4. Klassenarbeit",
+              "hint": "Vorbereitung, Durchführung und Nachbereitung der 4. KA",
+              "competencies": [
+                "M-3.2.1-2",
+                "M-3.2.1-3",
+                "M-3.2.1-4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "unit-7",
+          "title": "Auswertung von Daten",
+          "type": "unit",
+          "color": "indigo",
+          "totalHours": 7,
+          "startWeek": 30,
+          "startDayIdx": 2,
+          "locked": false,
+          "competencies": [
+            "M-3.2.5-1",
+            "M-3.2.5-2",
+            "M-3.2.5-3",
+            "MA-22-1-284",
+            "MA-22-2-284",
+            "MA-22-3-284"
+          ],
+          "defaultTopics": [
+            {
+              "title": "Mittelwert und Median",
+              "hint": "Kenngrößen bestimmen, vergleichen und statistische Aussagen bewerten",
+              "competencies": [
+                "M-3.2.5-1",
+                "M-3.2.5-3"
+              ]
+            },
+            {
+              "title": "Daten aus Sekundärquellen & Boxplots",
+              "hint": "Boxplots erstellen sowie Verteilungen mithilfe von Boxplots interpretieren und vergleichen",
+              "competencies": [
+                "M-3.2.5-1",
+                "M-3.2.5-2",
+                "M-3.2.5-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "blk-1793467644767",
+          "title": "Klassenarbeit 1",
+          "type": "exam",
+          "color": "exam",
+          "totalHours": 2,
+          "startWeek": 8,
+          "startDayIdx": 0,
+          "locked": true,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "Analysis: Terme mit einer Variablen",
+              "hint": "",
+              "competencies": []
+            }
+          ]
+        },
+        {
+          "id": "blk-1793491208559",
+          "title": "Wiederholung Dreiecke",
+          "type": "unit",
+          "color": "green",
+          "totalHours": 2,
+          "startWeek": 7,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "Dreiecke Beschriften, Geodreieck und Zirkel nutzen",
+              "hint": "",
+              "competencies": []
+            }
+          ]
+        },
+        {
+          "id": "blk-1793491381206",
+          "title": "Klassenarbeit 2",
+          "type": "exam",
+          "color": "exam",
+          "totalHours": 2,
+          "startWeek": 16,
+          "startDayIdx": 0,
+          "locked": true,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "Lineare Funktionen und Ortslinien",
+              "hint": "",
+              "competencies": []
+            }
+          ]
+        },
+        {
+          "id": "blk-1793491541368",
+          "title": "Klassenarbeit 3",
+          "type": "exam",
+          "color": "exam",
+          "totalHours": 2,
+          "startWeek": 24,
+          "startDayIdx": 0,
+          "locked": true,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "",
+              "hint": "",
+              "competencies": []
+            }
+          ]
+        },
+        {
+          "id": "blk-1793491555577",
+          "title": "Klassenarbeit 4",
+          "type": "exam",
+          "color": "exam",
+          "totalHours": 2,
+          "startWeek": 32,
+          "startDayIdx": 0,
+          "locked": true,
+          "competencies": [],
+          "defaultTopics": []
+        },
+        {
+          "id": "blk-1793491718565",
+          "title": "Wiederholung",
+          "type": "unit",
+          "color": "grey",
+          "totalHours": 2,
+          "startWeek": 23,
+          "startDayIdx": 1,
+          "locked": true,
+          "competencies": [],
+          "defaultTopics": []
+        },
+        {
+          "id": "blk-1793491787594",
+          "title": "Wiederholung / Übung / Puffer",
+          "type": "unit",
+          "color": "grey",
+          "totalHours": 2,
+          "startWeek": 15,
+          "startDayIdx": 1,
+          "locked": true,
+          "competencies": [],
+          "defaultTopics": []
+        },
+        {
+          "id": "blk-1793492194360",
+          "title": "Wahrscheinlichkeiten bestimmen",
+          "type": "unit",
+          "color": "purple",
+          "totalHours": 8,
+          "startWeek": 34,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "Thema 1",
+              "hint": "",
+              "competencies": []
+            }
+          ]
+        },
+        {
+          "id": "blk-1793492358122",
+          "title": "Wiederholung / Übung / Puffer",
+          "type": "unit",
+          "color": "grey",
+          "totalHours": 2,
+          "startWeek": 31,
+          "startDayIdx": 1,
+          "locked": true,
+          "competencies": [],
+          "defaultTopics": []
+        },
+        {
+          "id": "blk-1793556862415",
+          "title": "Übung vor der Klassenarbeit",
+          "type": "unit",
+          "color": "grey",
+          "totalHours": 1,
+          "startWeek": 7,
+          "startDayIdx": 0,
+          "locked": false,
+          "competencies": [],
+          "defaultTopics": [
+            {
+              "title": "Üben und Wiederholen vor der Klassenarbeit",
+              "hint": "",
+              "competencies": []
+            }
+          ]
+        }
+      ],
+      "hourDetails": {
+        "6-3": {
+          "topic": "Terme umformen",
+          "hint": ""
+        },
+        "6-2": {
+          "hint": "",
+          "topic": ""
+        },
+        "6-1": {
+          "hint": "",
+          "topic": ""
+        },
+        "6-0": {
+          "hint": "",
+          "topic": ""
+        },
+        "5-3": {
+          "hint": "",
+          "topic": ""
+        },
+        "5-2": {
+          "hint": "",
+          "topic": ""
+        },
+        "5-1": {
+          "hint": "",
+          "topic": ""
+        },
+        "5-0": {
+          "hint": "",
+          "topic": ""
+        },
+        "4-3": {
+          "hint": "",
+          "topic": ""
+        },
+        "4-2": {
+          "hint": "",
+          "topic": ""
+        },
+        "4-1": {
+          "hint": "",
+          "topic": ""
+        },
+        "4-0": {
+          "hint": "",
+          "topic": ""
+        },
+        "3-3": {
+          "hint": "",
+          "topic": ""
+        },
+        "3-2": {
+          "hint": "",
+          "topic": ""
+        },
+        "3-1": {
+          "hint": "",
+          "topic": ""
+        },
+        "3-0": {
+          "hint": "",
+          "topic": ""
+        },
+        "7-0": {
+          "topic": "Wiederholung Üben, Vertiefen & 1. Klassenarbeit",
+          "hint": "Ausgabe der Checkliste, Wiederholung und Übung ",
+          "competencies": [
+            "M-3.2.1-1",
+            "M-3.2.1-5",
+            "M-3.2.1-6",
+            "M-3.2.1-7",
+            "M-3.2.1-8"
+          ]
+        },
+        "7-1": {
+          "topic": "Dreiecke Beschriften, Geodreieck und Zirkel nutzen",
+          "hint": "Grundlagenwiederholung"
+        },
+        "7-3": {
+          "topic": "Wiederholung Üben, Vertiefen & 1. Klassenarbeit"
+        }
+      }
+    }
+  ],
+  "customCatalogSections": [
+    {
+      "id": "bp-mathematik-1793466811284-0",
+      "subject": "Mathematik",
+      "level": "3.1 Klassen 5/6",
+      "title": "Zahlbereiche erkunden",
+      "items": [
+        {
+          "id": "MA-1-1-284",
+          "num": "(1)",
+          "text": "die Prinzipien des *dezimalen Stellenwertsystems* im Vergleich zu einem anderen Zahlensystem beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-1-2-284",
+          "num": "(2)",
+          "text": "*natürliche Zahlen* bis zur Größenordnung Billion lesen und nach Hören in *Ziffern* schreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-1-3-284",
+          "num": "(3)",
+          "text": "Eigenschaften *natürlicher Zahlen* untersuchen (einfache *Primzahlen* erkennen, *Primfaktoren* bestimmen, die *Teilbarkeitsregeln* für $2, 3, 5, 6, 9, 10$ anwenden)",
+          "pRefs": []
+        },
+        {
+          "id": "MA-1-4-284",
+          "num": "(4)",
+          "text": "*ganze Zahlen* zur Beschreibung von Realsituationen verwenden, insbesondere unter den Aspekten Skala und Änderung",
+          "pRefs": []
+        },
+        {
+          "id": "MA-1-5-284",
+          "num": "(5)",
+          "text": "*Brüche* zur Beschreibung von Realsituationen verwenden, insbesondere unter den Aspekten Anteil, Teile eines oder mehrerer Ganzer, Verhältnis, Operator, Maßzahl einer Größe",
+          "pRefs": []
+        },
+        {
+          "id": "MA-1-6-284",
+          "num": "(6)",
+          "text": "*Brüche* in verschiedenen Formen darstellen (zum Beispiel durch geometrische Figuren, Bruchstreifen)",
+          "pRefs": []
+        },
+        {
+          "id": "MA-1-7-284",
+          "num": "(7)",
+          "text": "*rationale Zahlen* und *Punkte* auf der *Zahlengeraden* einander zuordnen und *rationale Zahlen* vergleichen und anordnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-1-8-284",
+          "num": "(8)",
+          "text": "den *Betrag* einer Zahl angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-1-9-284",
+          "num": "(9)",
+          "text": "erläutern, dass zwischen zwei verschiedenen *rationalen Zahlen* stets beliebig viele weitere *rationale Zahlen* liegen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-1-10-284",
+          "num": "(10)",
+          "text": "*Brüche* in *Dezimalzahlen* (abbrechend oder periodisch) und abbrechende *Dezimalzahlen* in *Brüche* umwandeln",
+          "pRefs": []
+        },
+        {
+          "id": "MA-1-11-284",
+          "num": "(11)",
+          "text": "*Brüche*, *Dezimalzahlen* und Prozentangaben ineinander umwandeln",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-1",
+      "subject": "Mathematik",
+      "level": "3.1 Klassen 5/6",
+      "title": "Mit Zahlen rechnen",
+      "items": [
+        {
+          "id": "MA-2-1-284",
+          "num": "(12)",
+          "text": "einfache Rechnungen sicher im Kopf durchführen, unter anderem um Ergebnisse überschlägig zu überprüfen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-2-2-284",
+          "num": "(13)",
+          "text": "*natürliche Zahlen* und positive *Dezimalzahlen* schriftlich *addieren*, *subtrahieren*, *multiplizieren* (dabei ein *Faktor* maximal 3-stellig) und *dividieren* (*Divisor* maximal 2-stellig)",
+          "pRefs": []
+        },
+        {
+          "id": "MA-2-3-284",
+          "num": "(14)",
+          "text": "bei *Division* und *Multiplikation* von positiven *Dezimalzahlen* Kommaverschiebungen anwenden und das Verfahren begründen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-2-4-284",
+          "num": "(15)",
+          "text": "*Potenzen* als Kurzschreibweise eines *Produkts* erklären und verwenden sowie die *Quadratzahlen* von $1^2$ bis $20^2$ wiedergeben und erkennen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-2-5-284",
+          "num": "(16)",
+          "text": "*Brüche erweitern* und *kürzen*",
+          "pRefs": []
+        },
+        {
+          "id": "MA-2-6-284",
+          "num": "(17)",
+          "text": "*Brüche* mit *natürlichen Zahlen multiplizieren* und *Brüche* durch *natürliche Zahlen dividieren*",
+          "pRefs": []
+        },
+        {
+          "id": "MA-2-7-284",
+          "num": "(18)",
+          "text": "*rationale Zahlen* in Bruch- und in Dezimaldarstellung *addieren*, *subtrahieren*, *multiplizieren*, *dividieren*",
+          "pRefs": []
+        },
+        {
+          "id": "MA-2-8-284",
+          "num": "(19)",
+          "text": "Zahlenwerte und Größenangaben situationsgerecht *runden* und gerundete Angaben interpretieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-2-9-284",
+          "num": "(20)",
+          "text": "die Genauigkeit von Ergebnissen, die durch Rechnen mit gerundeten Werten gewonnen wurden, bewerten",
+          "pRefs": []
+        },
+        {
+          "id": "MA-2-10-284",
+          "num": "(21)",
+          "text": "*natürliche Zahlen* in Zehnerpotenzschreibweise angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-2-11-284",
+          "num": "(22)",
+          "text": "Rechnungen unter Verwendung der *Umkehroperation* überprüfen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-2",
+      "subject": "Mathematik",
+      "level": "3.1 Klassen 5/6",
+      "title": "Mit Zahltermen arbeiten",
+      "items": [
+        {
+          "id": "MA-3-1-284",
+          "num": "(23)",
+          "text": "Sachsituationen (auch aus der Geometrie und bei Zahlenmustern) durch *Zahlterme* beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-3-2-284",
+          "num": "(24)",
+          "text": "Fachbegriffe für Rechenarten (*Addition*, *Subtraktion*, *Multiplikation*, *Division*), Rechenoperationen (*addieren*, *subtrahieren*, *multiplizieren*, *dividieren*, *potenzieren*) und Rechenoperanden (*Summand*, *Faktor*, *Minuend*, *Subtrahend*, *Dividend*, *Divisor*, *Basis*, *Exponent*) verwenden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-3-3-284",
+          "num": "(25)",
+          "text": "bei der Berechnung von *Zahltermen* Rechengesetze für Rechenvorteile nutzen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-3-4-284",
+          "num": "(26)",
+          "text": "den *Wert* von *Zahltermen* mit *Klammern* in einfachen Fällen berechnen, zum Beispiel *rationale Zahlen* treten nur in gleicher Darstellung auf",
+          "pRefs": []
+        },
+        {
+          "id": "MA-3-5-284",
+          "num": "(27)",
+          "text": "einfache und zusammengesetzte *Zahlterme* mit den Fachbegriffen *Summe*, *Differenz*, *Produkt*, *Quotient*, *Potenz* beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-3-6-284",
+          "num": "(28)",
+          "text": "einfache Aufgaben mit Unbekannten durch Ausprobieren oder Rückwärtsrechnen lösen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-3",
+      "subject": "Mathematik",
+      "level": "3.1 Klassen 5/6",
+      "title": "Mit Größen umgehen",
+      "items": [
+        {
+          "id": "MA-4-1-284",
+          "num": "(1)",
+          "text": "Messvorgänge und die Verwendung von *Einheiten* erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-4-2-284",
+          "num": "(2)",
+          "text": "in ihrem Umfeld Längen, *Flächeninhalte*, *Volumina*, Massen, Zeitspannen messen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-4-3-284",
+          "num": "(3)",
+          "text": "Größenangaben durch *Maßzahl* und *Einheit* darstellen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-4-4-284",
+          "num": "(4)",
+          "text": "die Bedeutung gängiger Vorsilben wie zum Beispiel milli, centi, dezi, kilo, Mega erklären",
+          "pRefs": []
+        },
+        {
+          "id": "MA-4-5-284",
+          "num": "(5)",
+          "text": "*Einheiten* für Masse, Zeit(-spanne), Geld, Länge, *Flächeninhalt* und *Volumen* verwenden und umwandeln",
+          "pRefs": []
+        },
+        {
+          "id": "MA-4-6-284",
+          "num": "(6)",
+          "text": "alltagsbezogene Repräsentanten als Schätzhilfe für Größenangaben verwenden, auch zur Plausibilitätsprüfung",
+          "pRefs": []
+        },
+        {
+          "id": "MA-4-7-284",
+          "num": "(7)",
+          "text": "*Winkelweiten* messen und schätzen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-4-8-284",
+          "num": "(8)",
+          "text": "mit Größenangaben rechnen und dabei *Einheiten* korrekt anwenden",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-4",
+      "subject": "Mathematik",
+      "level": "3.1 Klassen 5/6",
+      "title": "Bei Figuren und Körpern Größen berechnen",
+      "items": [
+        {
+          "id": "MA-5-1-284",
+          "num": "(9)",
+          "text": "den *Umfang* von *Rechteck*, *Quadrat*, *Dreieck*, *Trapez*, *Parallelogramm* und *Kreis* sowie den *Umfang* zusammengesetzter Figuren bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-5-2-284",
+          "num": "(10)",
+          "text": "die Zahl $\\pi$ als Verhältnis von *Umfang* und *Durchmesser* eines *Kreises* erklären",
+          "pRefs": []
+        },
+        {
+          "id": "MA-5-3-284",
+          "num": "(11)",
+          "text": "die Formel für den *Flächeninhalt* eines *Rechtecks* mit dem Grundprinzip des Messens erklären",
+          "pRefs": []
+        },
+        {
+          "id": "MA-5-4-284",
+          "num": "(12)",
+          "text": "die Formeln für den *Flächeninhalt* eines *Parallelogramms* und eines *Dreiecks* geometrisch erklären und die Formel für den *Flächeninhalt* eines *Kreises* durch einfache anschauliche Überlegungen erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-5-5-284",
+          "num": "(13)",
+          "text": "den *Flächeninhalt* von *Quadrat*, *Rechteck*, *Parallelogramm*, *Trapez*, *Dreieck* und *Kreis* berechnen und den *Flächeninhalt* von daraus zusammengesetzten Figuren bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-5-6-284",
+          "num": "(14)",
+          "text": "die Formel für das *Volumen* eines *Quaders* mit dem Grundprinzip des Messens erklären",
+          "pRefs": []
+        },
+        {
+          "id": "MA-5-7-284",
+          "num": "(15)",
+          "text": "den *Oberflächeninhalt* und das *Volumen* von *Würfeln* und *Quadern* und daraus zusammengesetzten *Körpern* bestimmen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-5",
+      "subject": "Mathematik",
+      "level": "3.1 Klassen 5/6",
+      "title": "Geometrische Objekte und Beziehungen identifizieren und beschreiben",
+      "items": [
+        {
+          "id": "MA-6-1-284",
+          "num": "(1)",
+          "text": "Lagebeziehungen von *Strecken* und *Geraden* (*parallel*, *senkrecht*) mithilfe eines Geodreiecks untersuchen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-6-2-284",
+          "num": "(2)",
+          "text": "*Winkel* unter Verwendung der Begriffe *Scheitel* und *Schenkel* beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-6-3-284",
+          "num": "(3)",
+          "text": "*rechte*, *spitze* und *stumpfe Winkel* identifizieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-6-4-284",
+          "num": "(4)",
+          "text": "*Achsensymmetrie* und *Punktsymmetrie* bei Figuren erkennen und die *Symmetrieachse* beziehungsweise das *Symmetriezentrum* identifizieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-6-5-284",
+          "num": "(5)",
+          "text": "*rechtwinklige*, *spitzwinklige*, *stumpfwinklige*, *gleichschenklige* und *gleichseitige Dreiecke* identifizieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-6-6-284",
+          "num": "(6)",
+          "text": "*Kreise* und *Vierecke* (*Quadrat*, *Rechteck*, *Raute*, *Drachenviereck*, *Parallelogramm*, *Trapez*) identifizieren und deren spezielle Eigenschaften beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-6-7-284",
+          "num": "(7)",
+          "text": "vorgegebene *Körper* (*Quader*, *Würfel*, *Prisma*, *Zylinder*, *Pyramide*, *Kegel* und *Kugel*) erkennen und benennen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-6",
+      "subject": "Mathematik",
+      "level": "3.1 Klassen 5/6",
+      "title": "Geometrische Objekte zeichnen und konstruieren",
+      "items": [
+        {
+          "id": "MA-7-1-284",
+          "num": "(8)",
+          "text": "sicher mit Geodreieck, Lineal und Zirkel umgehen und damit geometrische Objekte zeichnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-7-2-284",
+          "num": "(9)",
+          "text": "*Kreise* bei vorgegebenem *Radius* oder *Durchmesser* mithilfe eines Zirkels zeichnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-7-3-284",
+          "num": "(10)",
+          "text": "*Orthogonalen*, *Parallelen* und *Winkel* vorgegebener *Winkelweite* mithilfe eines Geodreiecks zeichnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-7-4-284",
+          "num": "(11)",
+          "text": "den *Abstand* zwischen *Punkt* und *Gerade* bestimmen, bei *Dreiecken Höhen* einzeichnen sowie den *Abstand* zwischen *Parallelen* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-7-5-284",
+          "num": "(12)",
+          "text": "geometrische Objekte in selbstständig skalierten zweidimensionalen *kartesischen Koordinatensystemen* darstellen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-7-6-284",
+          "num": "(13)",
+          "text": "*Achsenspiegelungen* und *Punktspiegelungen* durchführen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-7-7-284",
+          "num": "(14)",
+          "text": "*Netze*, *Schrägbilder*, *Grund-* und *Aufrisse* von *Quadern* und *Würfeln* zeichnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-7-8-284",
+          "num": "(15)",
+          "text": "Zusammenhänge zwischen den Darstellungsformen *Netz*, *Schrägbild* und Modell bei geraden *Körpern* (*Quader*, *Würfel*, *Prisma*, *Zylinder*, *Pyramide* und *Kegel*) herstellen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-7",
+      "subject": "Mathematik",
+      "level": "3.1 Klassen 5/6",
+      "title": "Zusammenhänge beschreiben",
+      "items": [
+        {
+          "id": "MA-8-1-284",
+          "num": "(1)",
+          "text": "einfache Zusammenhänge zwischen Zahlen oder Größen erkennen und beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-8-2-284",
+          "num": "(2)",
+          "text": "Muster (zum Beispiel Zahlenfolgen) erkennen, verbal beschreiben und diese fortsetzen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-8-3-284",
+          "num": "(3)",
+          "text": "*Punkte* in ein *Koordinatensystem* eintragen und die *Koordinaten* von *Punkten* ablesen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-8-4-284",
+          "num": "(4)",
+          "text": "einfache funktionale Zusammenhänge in verbaler, tabellarischer, ikonischer und graphischer Form (auch im *Koordinatensystem*) darstellen und zwischen Darstellungsformen wechseln",
+          "pRefs": []
+        },
+        {
+          "id": "MA-8-5-284",
+          "num": "(5)",
+          "text": "*proportionale* und *antiproportionale* Zusammenhänge in konkreten Situationen erkennen und Sachprobleme durch proportionales oder antiproportionales Rechnen lösen, auch in der Darstellungsform Dreisatz",
+          "pRefs": []
+        },
+        {
+          "id": "MA-8-6-284",
+          "num": "(6)",
+          "text": "den dynamischen Zusammenhang zwischen Größen in einfachen Situationen (Länge – *Umfang* – *Flächeninhalt* – *Volumen*) anschaulich erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-8-7-284",
+          "num": "(7)",
+          "text": "Originallängen, Bildlängen oder *Maßstäbe* im Zusammenhang mit maßstäblichen Angaben berechnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-8-8-284",
+          "num": "(8)",
+          "text": "maßstäbliche Zeichnungen anfertigen, auch mit selbstgewähltem, geeignetem *Maßstab*",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-8",
+      "subject": "Mathematik",
+      "level": "3.1 Klassen 5/6",
+      "title": "Daten erfassen, darstellen und auswerten",
+      "items": [
+        {
+          "id": "MA-9-1-284",
+          "num": "(1)",
+          "text": "zu einer statistischen Fragestellung eine Datenerhebung planen und durchführen, auch unter den Aspekten Stichprobenauswahl und Erhebungsinstrument, und dabei *Urlisten*, *Strichlisten*, *Häufigkeitstabellen* anfertigen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-9-2-284",
+          "num": "(2)",
+          "text": "*absolute* und *relative Häufigkeiten* (auch in Prozent) bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-9-3-284",
+          "num": "(3)",
+          "text": "Daten graphisch darstellen (*Balken-*, *Säulen-*, *Streifen-*, *Kreisdiagramm*), auch unter Verwendung von Tabellenkalkulation",
+          "pRefs": []
+        },
+        {
+          "id": "MA-9-4-284",
+          "num": "(4)",
+          "text": "die Kenngrößen *Maximum*, *Minimum*, *Spannweite* und *Mittelwert* (*arithmetisches Mittel*) bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-9-5-284",
+          "num": "(5)",
+          "text": "Daten aus vorgegebenen Sekundärquellen (zum Beispiel Texten, Diagrammen, bildlichen Darstellungen) entnehmen und interpretieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-9-6-284",
+          "num": "(6)",
+          "text": "statistische Aussagen mithilfe der Kenngrößen von Daten formulieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-9-7-284",
+          "num": "(7)",
+          "text": "Daten aus ihrer Erfahrungswelt auch bei unterschiedlichen Darstellungsformen auswerten, vergleichen und deuten, auch mithilfe von Tabellenkalkulation",
+          "pRefs": []
+        },
+        {
+          "id": "MA-9-8-284",
+          "num": "(8)",
+          "text": "statistische Darstellungen hinsichtlich ihrer Eignung und hinsichtlich Irreführung beurteilen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-9",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Zahlterme berechnen",
+      "items": [
+        {
+          "id": "MA-10-1-284",
+          "num": "(1)",
+          "text": "*Zahlterme* mit *rationalen Zahlen* – auch in unterschiedlicher Darstellung – vereinfachen und deren *Wert* berechnen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-10",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Mit Prozenten und Zinsen umgehen",
+      "items": [
+        {
+          "id": "MA-11-1-284",
+          "num": "(2)",
+          "text": "*Prozentwert*, *Grundwert* und *Prozentsatz* identifizieren, visualisieren (zum Beispiel Prozentstreifen) und berechnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-11-2-284",
+          "num": "(3)",
+          "text": "*Zinsen* und iterativ *Zinseszinsen* berechnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-11-3-284",
+          "num": "(4)",
+          "text": "eine Tabellenkalkulation verwenden, um *Zinssatz*, Tilgung/Sparrate und Laufzeit näherungsweise zu bestimmen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-11",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Mit Termen umgehen, die auch Variablen enthalten",
+      "items": [
+        {
+          "id": "MA-12-1-284",
+          "num": "(5)",
+          "text": "Situationen unter Verwendung von *Variablen* und *Termen* beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-12-2-284",
+          "num": "(6)",
+          "text": "Zahlenfolgen fortsetzen und unter Verwendung von *Variablen* beschreiben (auch die Folge der ungeraden und geraden Zahlen)",
+          "pRefs": []
+        },
+        {
+          "id": "MA-12-3-284",
+          "num": "(7)",
+          "text": "den *Wert* von *Termen*, die *Variablen* enthalten, durch Einsetzen berechnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-12-4-284",
+          "num": "(8)",
+          "text": "die *Assoziativgesetze*, die *Kommutativgesetze* sowie das *Distributivgesetz* angeben und an Beispielen erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-12-5-284",
+          "num": "(9)",
+          "text": "die Rechengesetze zum Gliedern, Umformen oder Berechnen von *Termen* anwenden, auch *Ausmultiplizieren* von *Summen* und *Ausklammern*",
+          "pRefs": []
+        },
+        {
+          "id": "MA-12-6-284",
+          "num": "(10)",
+          "text": "die *binomischen Formeln* bei *Termen*, die nur eine *Variable* enthalten, auch zum *Faktorisieren* anwenden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-12-7-284",
+          "num": "(11)",
+          "text": "einfache Formeln, unter anderem $v = \\frac{s}{t}$, nach jeder *Variablen* auflösen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-12",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Mit Wurzeln umgehen",
+      "items": [
+        {
+          "id": "MA-13-1-284",
+          "num": "(12)",
+          "text": "den Zusammenhang zwischen *Wurzelziehen* und *Quadrieren* erklären",
+          "pRefs": []
+        },
+        {
+          "id": "MA-13-2-284",
+          "num": "(13)",
+          "text": "den *Wert* der *Quadratwurzel* einer Zahl in einfachen Fällen unter Verwendung bekannter *Quadratzahlen* abschätzen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-13-3-284",
+          "num": "(14)",
+          "text": "*Zahlterme* mit *Quadratwurzeln* vereinfachen, auch durch teilweises *Wurzelziehen*",
+          "pRefs": []
+        },
+        {
+          "id": "MA-13-4-284",
+          "num": "(15)",
+          "text": "anhand eines Beispiels erklären, dass im Allgemeinen $\\sqrt{a} + \\sqrt{b} \\neq \\sqrt{a+b}$ ist, aber $\\sqrt{a\\cdot b} = \\sqrt{a}\\cdot\\sqrt{b}$ ist",
+          "pRefs": []
+        },
+        {
+          "id": "MA-13-5-284",
+          "num": "(16)",
+          "text": "die Definition der *Wurzel* auch zur Bestimmung von *Kubikwurzeln* anwenden",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-13",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Zahlbereichserweiterungen untersuchen",
+      "items": [
+        {
+          "id": "MA-14-1-284",
+          "num": "(17)",
+          "text": "anhand geeigneter Beispiele die Unvollständigkeit der *rationalen Zahlen* beschreiben und die Notwendigkeit der Zahlbereichserweiterung auf *reelle Zahlen* begründen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-14-2-284",
+          "num": "(18)",
+          "text": "Beispiele für *irrationale Zahlen* angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-14-3-284",
+          "num": "(19)",
+          "text": "ein iteratives Verfahren (zum Beispiel Heron-Verfahren, Intervallschachtelung) zur Bestimmung einer *Wurzel* durchführen, bewerten und mit einem digitalen Werkzeug implementieren",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-14",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Gleichungen lösen",
+      "items": [
+        {
+          "id": "MA-15-1-284",
+          "num": "(20)",
+          "text": "*lineare Gleichungen* durch systematisches Probieren und *Äquivalenzumformungen* lösen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-15-2-284",
+          "num": "(21)",
+          "text": "die *Lösung* eines *linearen Gleichungssystems* mit zwei *Variablen* mithilfe eines Verfahrens bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-15-3-284",
+          "num": "(22)",
+          "text": "die *Lösungen* einer *quadratischen Gleichung* mithilfe einer Formel bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-15-4-284",
+          "num": "(23)",
+          "text": "den *Satz vom Nullprodukt* zum Lösen von *Gleichungen* verwenden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-15-5-284",
+          "num": "(24)",
+          "text": "eine *quadratische Gleichung* zu vorgegebenen *Lösungen* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-15-6-284",
+          "num": "(25)",
+          "text": "*Bruchgleichungen* lösen, bei denen die einmalige Multiplikation mit $x^n$ oder mit genau einem *Linearfaktor* zielführend ist",
+          "pRefs": []
+        },
+        {
+          "id": "MA-15-7-284",
+          "num": "(26)",
+          "text": "die Lösbarkeit und Lösungsvielfalt von *linearen* und *quadratischen Gleichungen* sowie *linearen Gleichungssystemen* untersuchen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-15-8-284",
+          "num": "(27)",
+          "text": "*lineare* und *quadratische Gleichungen* sowie *lineare Gleichungssysteme* geometrisch als Schnittproblem von *Graphen* interpretieren und so näherungsweise lösen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-15-9-284",
+          "num": "(28)",
+          "text": "einfache *lineare* und *quadratische Ungleichungen* geometrisch interpretieren und mithilfe funktionaler Überlegungen lösen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-15",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Geometrische Figuren untersuchen",
+      "items": [
+        {
+          "id": "MA-16-1-284",
+          "num": "(1)",
+          "text": "*Winkelweiten* unter Verwendung von *Scheitel-* und *Nebenwinkeln* sowie *Stufen-* und *Wechselwinkeln* erschließen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-16-2-284",
+          "num": "(2)",
+          "text": "den *Winkelsummensatz* für *Dreiecke* begründen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-16-3-284",
+          "num": "(3)",
+          "text": "*Winkelweiten* und Streckenlängen durch Anwenden des *Winkelsummensatzes* oder des *Basiswinkelsatzes* beziehungsweise dessen *Kehrsatz* erschließen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-16-4-284",
+          "num": "(4)",
+          "text": "den *Satz des Thales* begründen und anwenden, insbesondere auf *Orthogonalität* schließen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-16-5-284",
+          "num": "(5)",
+          "text": "die Konstruierbarkeit von *Dreiecken* unter Verwendung der *Dreiecksungleichung* und des *Winkelsummensatzes* beurteilen sowie die Lösungsvielfalt bei Dreieckskonstruktionen untersuchen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-16-6-284",
+          "num": "(6)",
+          "text": "Streckenlängen und *Winkelweiten* in ebenen Figuren und *Körpern* durch maßstäbliches Zeichnen erschließen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-16",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Ortslinien konstruieren und mit Ortslinien arbeiten",
+      "items": [
+        {
+          "id": "MA-17-1-284",
+          "num": "(7)",
+          "text": "die *Mittelsenkrechte* einer *Strecke*, die *Winkelhalbierende* eines *Winkels* mit Zirkel und Lineal konstruieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-17-2-284",
+          "num": "(8)",
+          "text": "geometrische Probleme unter Verwendung von *Ortslinien* (*Kreislinie*, *Mittelsenkrechte*, *Winkelhalbierende*, *Mittelparallele*, *Thaleskreis*) zeichnerisch lösen, auch mit dynamischer Geometriesoftware, und die Lösung beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-17-3-284",
+          "num": "(9)",
+          "text": "den *Umkreismittelpunkt* und den *Inkreismittelpunkt* eines *Dreiecks* mit Zirkel und Lineal konstruieren und die Konstruktion begründen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-17-4-284",
+          "num": "(10)",
+          "text": "*Tangenten* an *Kreise* in *Punkten* auf dem *Kreis* und von *Punkten* außerhalb konstruieren",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-17",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Mit zentrischer Streckung und den Strahlensätzen arbeiten",
+      "items": [
+        {
+          "id": "MA-18-1-284",
+          "num": "(11)",
+          "text": "durch *zentrische Streckung* (auch negativer *Streckfaktor*) Figuren maßstäblich vergrößern und verkleinern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-18-2-284",
+          "num": "(12)",
+          "text": "Streckenlängen unter Nutzung der *Strahlensätze* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-18-3-284",
+          "num": "(13)",
+          "text": "die Nichtumkehrbarkeit des zweiten *Strahlensatzes* durch Angabe eines *Gegenbeispiels* begründen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-18",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Funktionale Zusammenhänge darstellen und nutzen",
+      "items": [
+        {
+          "id": "MA-19-1-284",
+          "num": "(1)",
+          "text": "Zusammenhänge durch Tabellen, *Gleichungen*, *Graphen* oder Text darstellen und situationsgerecht zwischen den Darstellungen wechseln",
+          "pRefs": []
+        },
+        {
+          "id": "MA-19-2-284",
+          "num": "(2)",
+          "text": "zu einer gegebenen *Funktion* eine Sachsituation angeben, die mithilfe dieser *Funktion* beschrieben werden kann",
+          "pRefs": []
+        },
+        {
+          "id": "MA-19-3-284",
+          "num": "(3)",
+          "text": "alltagsbezogene Sachverhalte aus Darstellungen ablesen (zum Beispiel größte und kleinste Werte, Zunehmen und Abnehmen, Zeitpunkte)",
+          "pRefs": []
+        },
+        {
+          "id": "MA-19-4-284",
+          "num": "(4)",
+          "text": "*Proportionalität* und *Antiproportionalität* in verschiedenen Darstellungsformen erkennen und für Berechnungen nutzen, auch in Sachzusammenhängen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-19-5-284",
+          "num": "(5)",
+          "text": "*Funktionen* als eindeutige Zuordnungen, zum Beispiel von *x-Werten* zu *y-Werten*, von nicht eindeutigen Zuordnungen unterscheiden",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-19",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Mit linearen Funktionen umgehen",
+      "items": [
+        {
+          "id": "MA-20-1-284",
+          "num": "(6)",
+          "text": "eine *Gerade* mit der *Gleichung* $y = mx + c$ unter anderem unter Verwendung von *Steigung* und *Steigungsdreiecken* zeichnen und einer *Geraden* eine *Gleichung* zuordnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-20-2-284",
+          "num": "(7)",
+          "text": "aus den *Koordinaten* zweier *Punkte* zunächst die *Steigung*, dann den *y-Achsenabschnitt* der zugehörigen *Geraden* berechnen und eine *Gleichung* der *Geraden* angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-20-3-284",
+          "num": "(8)",
+          "text": "bei *linearen Funktionen* das Änderungsverhalten im Sachzusammenhang mithilfe der *Änderungsrate* beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-20-4-284",
+          "num": "(9)",
+          "text": "die Lagebeziehung zweier *Geraden* anhand ihrer *Gleichungen* untersuchen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-20",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Mit quadratischen Funktionen umgehen",
+      "items": [
+        {
+          "id": "MA-21-1-284",
+          "num": "(10)",
+          "text": "quadratische Zusammenhänge durch Tabellen und *Gleichungen* beschreiben und graphisch darstellen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-21-2-284",
+          "num": "(11)",
+          "text": "Eigenschaften von *Parabeln* angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-21-3-284",
+          "num": "(12)",
+          "text": "den *Graphen* einer *quadratischen Funktion* mithilfe von *Wertetabellen* zeichnen oder ausgehend von der Lage des *Scheitels* skizzieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-21-4-284",
+          "num": "(13)",
+          "text": "die Wirkung der Parameter $a, d, e$ in der Parabelgleichung $y = a\\cdot(x - d)^2 + e$ auf den *Graphen* abbildungsgeometrisch als *Streckung*, *Spiegelung*, *Verschiebungen* deuten",
+          "pRefs": []
+        },
+        {
+          "id": "MA-21-5-284",
+          "num": "(14)",
+          "text": "die allgemeine Parabelgleichung $y = ax^2 + bx + c$ mithilfe funktionaler oder algebraischer Überlegungen in die *Scheitelform* $y = a\\cdot(x - d)^2 + e$ überführen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-21-6-284",
+          "num": "(15)",
+          "text": "den *Funktionsterm* einer *quadratischen Funktion* mithilfe von *Nullstellen* in *Linearfaktordarstellung* angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-21-7-284",
+          "num": "(16)",
+          "text": "Anwendungsaufgaben mithilfe *quadratischer Funktionen* lösen, auch Bestimmung größter und kleinster Werte",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-21",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Daten aus- und bewerten",
+      "items": [
+        {
+          "id": "MA-22-1-284",
+          "num": "(1)",
+          "text": "die Kenngröße *Median* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-22-2-284",
+          "num": "(2)",
+          "text": "zu einer statistischen Fragestellung Daten aus Sekundärquellen entnehmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-22-3-284",
+          "num": "(3)",
+          "text": "Aussagen, die auf einer Datenanalyse basieren, formulieren und bewerten",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-22",
+      "subject": "Mathematik",
+      "level": "3.2 Klassen 7/8",
+      "title": "Wahrscheinlichkeiten verstehen und berechnen",
+      "items": [
+        {
+          "id": "MA-23-1-284",
+          "num": "(4)",
+          "text": "die Bedeutung von Wahrscheinlichkeitsaussagen in alltäglichen Situationen erklären",
+          "pRefs": []
+        },
+        {
+          "id": "MA-23-2-284",
+          "num": "(5)",
+          "text": "die Begriffe *Ergebnis* und *Ereignis* bei *Zufallsexperimenten* erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-23-3-284",
+          "num": "(6)",
+          "text": "*Ereignisse* in geeigneter Form darstellen (unter anderem in Mengenschreibweise)",
+          "pRefs": []
+        },
+        {
+          "id": "MA-23-4-284",
+          "num": "(7)",
+          "text": "*Zufallsexperimente* – auch unter Verwendung digitaler Werkzeuge – durchführen und auswerten",
+          "pRefs": []
+        },
+        {
+          "id": "MA-23-5-284",
+          "num": "(8)",
+          "text": "die auftretenden *relativen Häufigkeiten* bei der Durchführung von *Zufallsexperimenten* als Schätzwerte von *Wahrscheinlichkeiten* deuten, die bei wachsendem Stichprobenumfang tendenziell besser werden (Gesetz der großen Zahlen)",
+          "pRefs": []
+        },
+        {
+          "id": "MA-23-6-284",
+          "num": "(9)",
+          "text": "die Anzahl der jeweiligen Möglichkeiten (mögliche und günstige *Ergebnisse*) in konkreten Situationen durch kombinatorische Überlegungen bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-23-7-284",
+          "num": "(10)",
+          "text": "*Wahrscheinlichkeiten* von *Ereignissen* vergleichen und insbesondere bei *Laplace-Experimenten* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-23-8-284",
+          "num": "(11)",
+          "text": "*Wahrscheinlichkeiten* unter Verwendung des *Gegenereignisses* berechnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-23-9-284",
+          "num": "(12)",
+          "text": "*Baumdiagramme* zur Darstellung mehrstufiger *Zufallsexperimente* erstellen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-23-10-284",
+          "num": "(13)",
+          "text": "*Wahrscheinlichkeiten* bei mehrstufigen *Zufallsexperimenten* mithilfe der *Pfadregeln* (*Produkt-*, *Summenregel*) bestimmen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-23",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Mit Potenzen umgehen",
+      "items": [
+        {
+          "id": "MA-24-1-284",
+          "num": "(1)",
+          "text": "Zahlen in *Normdarstellung* angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-24-2-284",
+          "num": "(2)",
+          "text": "*Potenzen* mit rationalen *Exponenten* als Wurzel- oder Bruchausdrücke deuten und zwischen den Darstellungsformen wechseln",
+          "pRefs": []
+        },
+        {
+          "id": "MA-24-3-284",
+          "num": "(3)",
+          "text": "die Rechengesetze für das *Multiplizieren*, *Dividieren* und *Potenzieren* von *Potenzen* begründen und anwenden",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-24",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Gleichungen lösen",
+      "items": [
+        {
+          "id": "MA-25-1-284",
+          "num": "(4)",
+          "text": "*Wurzelgleichungen* lösen, bei denen einmaliges *Quadrieren* zielführend ist",
+          "pRefs": []
+        },
+        {
+          "id": "MA-25-2-284",
+          "num": "(5)",
+          "text": "*Potenzgleichungen* lösen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-25-3-284",
+          "num": "(6)",
+          "text": "*Exponentialgleichungen* unter anderem im Zusammenhang mit Wachstumsprozessen lösen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-25-4-284",
+          "num": "(7)",
+          "text": "den *Logarithmus* einer Zahl als *Lösung* einer *Exponentialgleichung* verwenden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-25-5-284",
+          "num": "(8)",
+          "text": "**** die Methode der *Substitution* zum Lösen von *Gleichungen* anwenden, insbesondere bei biquadratischen *Gleichungen*",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-25",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Exponentielles Wachstum anwenden",
+      "items": [
+        {
+          "id": "MA-26-1-284",
+          "num": "(9)",
+          "text": "die Begriffe *Zinssatz*, *Anfangskapital*, *Endkapital*, *Laufzeit* und *Zinseszins* erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-26-2-284",
+          "num": "(10)",
+          "text": "die Formel $K_n = K_0 \\cdot q^n$ unter dem Aspekt des exponentiellen Wachstums für die Berechnung aller Größen anwenden und begründen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-26",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Mit Vektoren in der Tupeldarstellung arbeiten",
+      "items": [
+        {
+          "id": "MA-27-1-284",
+          "num": "(11)",
+          "text": "*Tupel* addieren, mit Skalaren multiplizieren sowie *Tupel* in einfachen Fällen als *Linearkombination* anderer *Tupel* darstellen und die Operationen geometrisch deuten",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-27",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Funktionsterme ableiten",
+      "items": [
+        {
+          "id": "MA-28-1-284",
+          "num": "(12)",
+          "text": "**** die Regel für konstanten Faktor, die *Potenzregel* sowie die *Summenregel* zum Ableiten von *Funktionstermen* anwenden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-28-2-284",
+          "num": "(13)",
+          "text": "**** die *Ableitungsfunktionen* der *Funktionen* $f$ und $g$ mit $f(x) = \\sin(x)$ und $g(x) = \\cos(x)$ angeben",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-28",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Größen bei Figuren und Körpern berechnen",
+      "items": [
+        {
+          "id": "MA-29-1-284",
+          "num": "(1)",
+          "text": "erklären, wie *Flächeninhalt* und *Umfang* eines *Kreises* mithilfe eines Grenzprozesses bestimmt werden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-29-2-284",
+          "num": "(2)",
+          "text": "*Winkelweiten* sowohl im Grad- als auch im *Bogenmaß* angeben und nutzen ****",
+          "pRefs": []
+        },
+        {
+          "id": "MA-29-3-284",
+          "num": "(3)",
+          "text": "die Länge von *Kreisbögen* und den *Flächeninhalt* von *Kreisausschnitten* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-29-4-284",
+          "num": "(4)",
+          "text": "die Formeln zur Berechnung von *Mantelflächeninhalten* (*Kegel*, *Zylinder*) herleiten",
+          "pRefs": []
+        },
+        {
+          "id": "MA-29-5-284",
+          "num": "(5)",
+          "text": "die Formeln für das *Volumen* von *Pyramide*, *Kegel* und *Kugel* durch Plausibilitätsbetrachtung erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-29-6-284",
+          "num": "(6)",
+          "text": "die Formel für das *Volumen* eines schiefen *Körpers* mit der Idee des Satzes von Cavalieri anschaulich erklären",
+          "pRefs": []
+        },
+        {
+          "id": "MA-29-7-284",
+          "num": "(7)",
+          "text": "den *Oberflächeninhalt* und das *Volumen* von *Prisma*, *Pyramide*, *Zylinder*, *Kegel* und *Kugel* berechnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-29-8-284",
+          "num": "(8)",
+          "text": "*Oberflächeninhalte* und *Volumina* bei zusammengesetzten *Körpern* bestimmen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-29",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Längen in kartesischen Koordinatensystemen berechnen",
+      "items": [
+        {
+          "id": "MA-30-1-284",
+          "num": "(9)",
+          "text": "den *Abstand* zweier *Punkte* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-30-2-284",
+          "num": "(10)",
+          "text": "den *Betrag* eines *Vektors* berechnen und als Länge deuten",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-30",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Körper zeichnerisch darstellen",
+      "items": [
+        {
+          "id": "MA-31-1-284",
+          "num": "(1)",
+          "text": "*Schrägbilder* und *Netze* (von *Prismen*, *Pyramiden*, *Zylindern* und *Kegeln*) skizzieren und die Darstellungsformen ineinander überführen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-31",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Geometrische Zusammenhänge beweisen und mit trigonometrischen Beziehungen arbeiten",
+      "items": [
+        {
+          "id": "MA-32-1-284",
+          "num": "(2)",
+          "text": "zwei gegebene Figuren mithilfe der jeweiligen Definition auf *Ähnlichkeit* und *Kongruenz* untersuchen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-32-2-284",
+          "num": "(3)",
+          "text": "*Dreiecke* mithilfe ausgewählter Ähnlichkeitssätze (Übereinstimmung in den Längenverhältnissen aller Seiten, Übereinstimmung in zwei *Winkelweiten*) auf *Ähnlichkeit* überprüfen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-32-3-284",
+          "num": "(4)",
+          "text": "unter Nutzung des *Satzes des Pythagoras* Längen von *Strecken* (*Hypotenuse*, *Katheten*) berechnen beziehungsweise mithilfe seines *Kehrsatzes* auf *Orthogonalität* schließen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-32-4-284",
+          "num": "(5)",
+          "text": "geometrische Zusammenhänge unter Verwendung bereits bekannter Sätze sowie mithilfe von Ähnlichkeitsbeziehungen und *Kongruenzsätzen* erschließen, begründen und beweisen, und Größen berechnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-32-5-284",
+          "num": "(6)",
+          "text": "Streckenlängen und *Winkelweiten* unter Nutzung der Längenverhältnisse *Sinus*, *Kosinus*, *Tangens* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-32-6-284",
+          "num": "(7)",
+          "text": "**** die Beziehungen $\\sin^2(\\alpha) + \\cos^2(\\alpha) = 1$, $\\sin(90^\\circ - \\alpha) = \\cos(\\alpha)$, $\\tan(\\alpha) = \\frac{\\sin(\\alpha)}{\\cos(\\alpha)}$ herleiten",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-32",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Mit geometrischen Objekten in kartesischen Koordinatensystemen umgehen",
+      "items": [
+        {
+          "id": "MA-33-1-284",
+          "num": "(8)",
+          "text": "*Vektoren* in Tupeldarstellung entsprechend ihrer Verwendung geometrisch als *Punkt* oder *Verschiebung* interpretieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-33-2-284",
+          "num": "(9)",
+          "text": "*Punkte* in das *Schrägbild* eines dreidimensionalen *kartesischen Koordinatensystems* eintragen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-33-3-284",
+          "num": "(10)",
+          "text": "den *Mittelpunkt* einer *Strecke* berechnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-33-4-284",
+          "num": "(11)",
+          "text": "**** *Vektoren* auf *Kollinearität* untersuchen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-33-5-284",
+          "num": "(12)",
+          "text": "**** *Geraden* und *Strecken* vektoriell mithilfe von *Parametergleichungen* beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-33-6-284",
+          "num": "(13)",
+          "text": "**** die Lagebeziehung von *Geraden* untersuchen und gegebenenfalls den *Schnittpunkt* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-33-7-284",
+          "num": "(14)",
+          "text": "**** *Geraden* mithilfe von *Spurpunkten* im *Schrägbild* eines dreidimensionalen *kartesischen Koordinatensystems* veranschaulichen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-33",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Mit Funktionen umgehen",
+      "items": [
+        {
+          "id": "MA-34-1-284",
+          "num": "(1)",
+          "text": "die *Graphen* der *Potenzfunktionen* $f$ mit $f(x) = x^n, n \\in \\mathbb{N}$ und $f(x) = x^k$ ($k = -1, -2$) unter Verwendung charakteristischer Eigenschaften skizzieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-34-2-284",
+          "num": "(2)",
+          "text": "anhand einer Betrachtung der *Graphen* von $f$ mit $f(x) = x^2$ und der *Wurzelfunktion* $g$ mit $g(x) = \\sqrt{x}$ den Funktionsbegriff und dabei auch die Begriffe *Definitionsmenge* und *Wertemenge* erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-34-3-284",
+          "num": "(3)",
+          "text": "**** anhand der *Funktion* $f$ mit $f(x) = x^2$ und der *Wurzelfunktion* $g$ mit $g(x) = \\sqrt{x}$ den Begriff der *Umkehrfunktion* beschreiben, den Zusammenhang ihrer *Graphen* erläutern und ihre *Definitionsmengen* und *Wertemengen* vergleichen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-34-4-284",
+          "num": "(4)",
+          "text": "die *Graphen* der *Exponentialfunktionen* $f$ mit $f(x) = c \\cdot a^x + d$ unter Verwendung charakteristischer Eigenschaften skizzieren ****",
+          "pRefs": []
+        },
+        {
+          "id": "MA-34-5-284",
+          "num": "(5)",
+          "text": "Wachstumsvorgänge mithilfe von *Exponentialfunktionen* beschreiben und Berechnungen durchführen sowie die Bedeutung von *Halbwertszeit* und *Verdopplungszeit* erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-34-6-284",
+          "num": "(6)",
+          "text": "**** die Wirkung von Parametern in *Funktionstermen* von *Potenz-*, *Exponential-* und *Wurzelfunktion* auf deren *Graphen* abbildungsgeometrisch als *Streckung*, *Spiegelung*, *Verschiebungen* deuten",
+          "pRefs": []
+        },
+        {
+          "id": "MA-34-7-284",
+          "num": "(7)",
+          "text": "**** *ganzrationale Funktionen* auf *Nullstellen* (auch mehrfache) untersuchen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-34-8-284",
+          "num": "(8)",
+          "text": "**** *Funktionsterme ganzrationaler Funktionen* mithilfe von *Nullstellen* in faktorisierter Form angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-34-9-284",
+          "num": "(9)",
+          "text": "**** die *Sinusfunktion* der Form $f(x) = a \\cdot \\sin(b \\cdot x)$ zur Beschreibung periodischer Vorgänge verwenden, insbesondere mithilfe digitaler Mathematikwerkzeuge",
+          "pRefs": []
+        },
+        {
+          "id": "MA-34-10-284",
+          "num": "(10)",
+          "text": "**** charakteristische *Punkte* von *Graphen* trigonometrischer *Funktionen* $f$ mit $f(x) = a \\cdot \\sin(b \\cdot x)$ angeben, auch auf ganz $\\mathbb{R}$",
+          "pRefs": []
+        },
+        {
+          "id": "MA-34-11-284",
+          "num": "(11)",
+          "text": "**** die *Graphen* trigonometrischer *Funktionen* $f$ mit $f(x) = a \\cdot \\sin(b \\cdot (x - c)) + d$ unter Verwendung charakteristischer Eigenschaften skizzieren und die Wirkung der Parameter $a, b, c, d$ abbildungsgeometrisch als *Streckung*, *Spiegelung*, *Verschiebungen* deuten, auch $\\sin(x + \\frac{\\pi}{2}) = \\cos(x)$",
+          "pRefs": []
+        },
+        {
+          "id": "MA-34-12-284",
+          "num": "(12)",
+          "text": "**** *Funktionen* auf ihr Verhalten für $|x| \\to \\infty$ und deren *Graphen* auf *Symmetrie* (zum *Ursprung* oder zur *y-Achse*) untersuchen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-34-13-284",
+          "num": "(13)",
+          "text": "**** die Definition für *Monotonie* angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-34-14-284",
+          "num": "(14)",
+          "text": "**** den Unterschied zwischen *lokalen* und *globalen Maxima* beziehungsweise *Minima* erklären",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-34",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Die Grundidee der Differentialrechnung verstehen und mit Ableitungen umgehen",
+      "items": [
+        {
+          "id": "MA-35-1-284",
+          "num": "(15)",
+          "text": "**** die *mittlere Änderungsrate* einer *Funktion* auf einem *Intervall* (*Differenzenquotient*) bestimmen und auch als *Sekantensteigung* interpretieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-35-2-284",
+          "num": "(16)",
+          "text": "**** die *momentane Änderungsrate* als *Ableitung* an einer *Stelle* aus der *mittleren Änderungsrate* durch Grenzwertüberlegungen bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-35-3-284",
+          "num": "(17)",
+          "text": "**** die *Ableitung* an einer *Stelle* als *Tangentensteigung* interpretieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-35-4-284",
+          "num": "(18)",
+          "text": "**** die *Gleichung* der *Tangente* und der *Normale* in einem *Kurvenpunkt* aufstellen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-35-5-284",
+          "num": "(19)",
+          "text": "**** eine *Tangente* an einen *Graphen* als lineare Approximation einer *Funktion* nutzen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-35-6-284",
+          "num": "(20)",
+          "text": "**** *Steigungswinkel* mithilfe der *Ableitung* berechnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-35-7-284",
+          "num": "(21)",
+          "text": "**** die *Ableitungsfunktion* als funktionale Beschreibung der *Ableitung* an beliebigen *Stellen* erklären",
+          "pRefs": []
+        },
+        {
+          "id": "MA-35-8-284",
+          "num": "(22)",
+          "text": "**** die *Faktorregel* und die *Summenregel* anschaulich begründen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-35-9-284",
+          "num": "(23)",
+          "text": "**** den *Monotoniesatz* erläutern und dessen Nichtumkehrbarkeit begründen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-35-10-284",
+          "num": "(24)",
+          "text": "**** die Eigenschaften von *Funktionen* und deren *Graphen* mithilfe von *Ableitungsfunktionen* (auch höheren *Ableitungen*) untersuchen (*Monotonie*, *Extrempunkte*, *Krümmungsverhalten*, *Wendepunkte*)",
+          "pRefs": []
+        },
+        {
+          "id": "MA-35-11-284",
+          "num": "(25)",
+          "text": "**** vom *Graphen* einer *Funktion* auf den *Graphen* ihrer *Ableitungsfunktion* schließen und umgekehrt",
+          "pRefs": []
+        },
+        {
+          "id": "MA-35-12-284",
+          "num": "(26)",
+          "text": "**** den Zusammenhang zwischen der *Funktion* $f$ mit $f(x) = \\sin(x)$ und ihrer *Ableitungsfunktion* $f'$ mit $f'(x) = \\cos(x)$ graphisch erläutern",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-35",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Wahrscheinlichkeiten verstehen und mit Wahrscheinlichkeiten rechnen",
+      "items": [
+        {
+          "id": "MA-36-1-284",
+          "num": "(1)",
+          "text": "den Begriff *bedingte Wahrscheinlichkeit* anhand eines Beispiels erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-36-2-284",
+          "num": "(2)",
+          "text": "*Vierfeldertafeln* erstellen und verwenden, auch zur Berechnung von *bedingten Wahrscheinlichkeiten*",
+          "pRefs": []
+        },
+        {
+          "id": "MA-36-3-284",
+          "num": "(3)",
+          "text": "*Ereignisse* auf *stochastische Unabhängigkeit* untersuchen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-36-4-284",
+          "num": "(4)",
+          "text": "*Ereignisse* mithilfe von *Zufallsgrößen* beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-36-5-284",
+          "num": "(5)",
+          "text": "die *Wahrscheinlichkeitsverteilung* einer *Zufallsgröße* angeben und im Sachzusammenhang interpretieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-36-6-284",
+          "num": "(6)",
+          "text": "den *Erwartungswert* einer *Zufallsgröße* bei gegebener *Wahrscheinlichkeitsverteilung* im Sachkontext erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-36-7-284",
+          "num": "(7)",
+          "text": "den *Erwartungswert* einer *Zufallsgröße* bei gegebener *Wahrscheinlichkeitsverteilung* berechnen, auch unter Verwendung des Summenzeichens $\\sum$ ****",
+          "pRefs": []
+        },
+        {
+          "id": "MA-36-8-284",
+          "num": "(8)",
+          "text": "**** die *Varianz* und *Standardabweichung* einer *Zufallsgröße* bei gegebener *Wahrscheinlichkeitsverteilung* berechnen und im Sachkontext erläutern",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-36",
+      "subject": "Mathematik",
+      "level": "3.3 Klassen 9/10",
+      "title": "Mit Binomialverteilungen umgehen",
+      "items": [
+        {
+          "id": "MA-37-1-284",
+          "num": "(9)",
+          "text": "**** die Begriffe *Bernoulli-Experiment* und *Bernoulli-Kette* erläutern und *Bernoulli-Experimente* von anderen *Zufallsexperimenten* unterscheiden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-37-2-284",
+          "num": "(10)",
+          "text": "**** die *Formel von Bernoulli* und die Bedeutung der *Binomialkoeffizienten* erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-37-3-284",
+          "num": "(11)",
+          "text": "**** *Wahrscheinlichkeiten binomialverteilter Zufallsgrößen* berechnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-37-4-284",
+          "num": "(12)",
+          "text": "**** *Binomialverteilungen* in *Histogrammen* graphisch darstellen und die Wirkung der Parameter $n$ und $p$ beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-37-5-284",
+          "num": "(13)",
+          "text": "**** die graphische Darstellung einer *Binomialverteilung* interpretieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-37-6-284",
+          "num": "(14)",
+          "text": "**** bei *Binomialverteilungen* den jeweils fehlenden Parameter ($n, p$ oder $k$) mit geeigneten Hilfsmitteln bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-37-7-284",
+          "num": "(15)",
+          "text": "**** die Kenngrößen *Erwartungswert*, *Varianz* und *Standardabweichung* einer *binomialverteilten Zufallsgröße* berechnen und ihren Zusammenhang am *Histogramm* erläutern",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-37",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Zahlenwerte approximieren",
+      "items": [
+        {
+          "id": "MA-38-1-284",
+          "num": "(1)",
+          "text": "die *eulersche Zahl* $e$ näherungsweise bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-38-2-284",
+          "num": "(2)",
+          "text": "ein iteratives Verfahren zur näherungsweisen Bestimmung von *Nullstellen* begründen und durchführen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-38",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Weitere Ableitungsregeln anwenden",
+      "items": [
+        {
+          "id": "MA-39-1-284",
+          "num": "(3)",
+          "text": "die *Produkt-* und *Kettenregel* zum Ableiten von *Funktionen* verwenden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-39-2-284",
+          "num": "(4)",
+          "text": "*gebrochenrationale Funktionen* durch Verbindung der Ableitungsregeln in einfachen Fällen ableiten (zum Beispiel $f(x) = \\frac{2}{3x^2 - 4}$, nicht jedoch $f(x) = \\frac{x}{3x^2 - 4}$)",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811284-39",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Integrationsregeln verwenden und Integrale berechnen",
+      "items": [
+        {
+          "id": "MA-40-1-284",
+          "num": "(5)",
+          "text": "die *Potenzregel*, die Regel für konstanten Faktor, die *Summenregel* sowie das Verfahren der linearen *Substitution* für die Bestimmung einer *Stammfunktion* verwenden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-40-2-284",
+          "num": "(6)",
+          "text": "*Stammfunktionsterme* zu den *Funktionstermen* $\\sin(x), \\cos(x), e^x, \\frac{1}{x}$ angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-40-3-284",
+          "num": "(7)",
+          "text": "den *Hauptsatz der Differential- und Integralrechnung* zur Berechnung von *bestimmten Integralen* nutzen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-40-4-285",
+          "num": "(8)",
+          "text": "*uneigentliche Integrale* untersuchen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-40",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Produkte von Vektoren bilden",
+      "items": [
+        {
+          "id": "MA-41-1-285",
+          "num": "(9)",
+          "text": "das *Skalarprodukt* berechnen, geometrisch interpretieren und bei Berechnungen nutzen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-41-2-285",
+          "num": "(10)",
+          "text": "das *Vektorprodukt* berechnen, geometrisch interpretieren und bei Berechnungen nutzen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-41",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Gauß-Algorithmus verwenden",
+      "items": [
+        {
+          "id": "MA-42-1-285",
+          "num": "(11)",
+          "text": "das *Gaußverfahren* zum Lösen eines *linearen Gleichungssystems* als ein Beispiel für ein algorithmisches Verfahren erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-42-2-285",
+          "num": "(12)",
+          "text": "das *Gaußverfahren*, auch in Matrixschreibweise, zum Lösen eines *linearen Gleichungssystems* durchführen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-42-3-285",
+          "num": "(13)",
+          "text": "die *Lösungsmenge* eines linearen $3\\times 3$-Gleichungssystems geometrisch interpretieren",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-42",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Winkelweiten, Abstände und Flächeninhalte in kartesischen Koordinatensystemen berechnen",
+      "items": [
+        {
+          "id": "MA-43-1-285",
+          "num": "(1)",
+          "text": "die *Orthogonalität* zweier *Vektoren* mithilfe des *Skalarprodukts* überprüfen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-43-2-285",
+          "num": "(2)",
+          "text": "*Winkelweiten* mithilfe des *Skalarprodukts* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-43-3-285",
+          "num": "(3)",
+          "text": "*Schnittwinkel* zwischen geometrischen Objekten (*Geraden* und *Ebenen*) bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-43-4-285",
+          "num": "(4)",
+          "text": "die *Hesse'sche Normalenform* einer Ebenengleichung zur Berechnung des *Abstands* eines *Punktes* zu einer *Ebene* anwenden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-43-5-285",
+          "num": "(5)",
+          "text": "*Abstände* zwischen den geometrischen Objekten *Punkt*, *Gerade* und *Ebene* (auch zwischen *windschiefen Geraden*) ermitteln",
+          "pRefs": []
+        },
+        {
+          "id": "MA-43-6-285",
+          "num": "(6)",
+          "text": "das *Vektorprodukt* zum Ermitteln von *Flächeninhalten* anwenden",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-43",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Das Integral nutzen",
+      "items": [
+        {
+          "id": "MA-44-1-285",
+          "num": "(7)",
+          "text": "das *bestimmte Integral* als Grenzwert einer *Summe* erläutern und geometrisch deuten",
+          "pRefs": []
+        },
+        {
+          "id": "MA-44-2-285",
+          "num": "(8)",
+          "text": "den *Mittelwert* einer *Funktion* auf einem *Intervall* berechnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-44-3-285",
+          "num": "(9)",
+          "text": "*Flächeninhalte* zwischen *Graph* und *x-Achse* und zwischen zwei *Graphen* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-44-4-285",
+          "num": "(10)",
+          "text": "das *Volumen* von *Körpern* berechnen, die durch Rotation von Flächen um die *x-Achse* entstehen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-44",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Produkte von Vektoren geometrisch nutzen",
+      "items": [
+        {
+          "id": "MA-45-1-285",
+          "num": "(1)",
+          "text": "das *Skalarprodukt* und das *Vektorprodukt* geometrisch deuten",
+          "pRefs": []
+        },
+        {
+          "id": "MA-45-2-285",
+          "num": "(2)",
+          "text": "einen gemeinsamen *orthogonalen Vektor* zu zwei *Vektoren* bestimmen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-45",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Vektorielle Darstellungen zur Beschreibung des Anschauungsraumes verwenden",
+      "items": [
+        {
+          "id": "MA-46-1-285",
+          "num": "(3)",
+          "text": "*Ebenen* mithilfe von *Spurpunkten* und *Spurgeraden* im *Schrägbild* eines *Koordinatensystems* veranschaulichen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-46-2-285",
+          "num": "(4)",
+          "text": "*Ebenen* mithilfe einer *Parameterdarstellung*, einer *Koordinatengleichung* und einer *Normalengleichung* analytisch beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-46-3-285",
+          "num": "(5)",
+          "text": "eine *Parameterdarstellung* einer *Ebene* in eine *Normalengleichung* und in eine *Koordinatengleichung* umrechnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-46-4-285",
+          "num": "(6)",
+          "text": "zwischen *Gerade* – *Ebene* und *Ebene* – *Ebene* die Lagebeziehung untersuchen sowie gegebenenfalls die Schnittgebilde rechnerisch bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-46-5-285",
+          "num": "(7)",
+          "text": "Problemstellungen, wie zum Beispiel *Spiegelung* eines *Punktes* an einer *Ebene*, *Spiegelung* einer *Geraden* an einem *Punkt*, Abstands-, Flächeninhalts- und Volumenberechnungen sowie Untersuchungen geradliniger Bewegungen, im Raum bearbeiten",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-46",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Vektorielle Darstellungen beim Beweisen nutzen",
+      "items": [
+        {
+          "id": "MA-47-1-285",
+          "num": "(8)",
+          "text": "einfache mathematische Aussagen und Sätze beweisen, wie zum Beispiel „In einem *Trapez* ist die Mittellinie *parallel* zu den Grundseiten“, „Die Seitenmitten eines räumlichen *Vierecks* bilden die Eckpunkte eines *Parallelogramms*“, „In einer *Raute* sind die *Diagonalen* zueinander *orthogonal*“, *Satz des Thales*",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-47",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Mit der natürlichen Exponential- und Logarithmusfunktion umgehen",
+      "items": [
+        {
+          "id": "MA-48-1-285",
+          "num": "(1)",
+          "text": "die besondere Bedeutung der *Basis* $e$ bei *Exponentialfunktionen* erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-48-2-285",
+          "num": "(2)",
+          "text": "die *Graphen* der *natürlichen Exponential-* und *Logarithmusfunktion* unter Verwendung charakteristischer Eigenschaften skizzieren und die Beziehung zwischen den *Graphen* beschreiben, auch unter dem Aspekt der *Umkehrfunktion*",
+          "pRefs": []
+        },
+        {
+          "id": "MA-48-3-285",
+          "num": "(3)",
+          "text": "charakteristische Eigenschaften der *Funktion* $f$ mit $f(x) = e^x$ beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-48-4-285",
+          "num": "(4)",
+          "text": "die *Ableitungsfunktion* und eine *Stammfunktion* der *Funktion* $f$ mit $f(x) = e^x$ angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-48-5-285",
+          "num": "(5)",
+          "text": "die *Ableitungsfunktion* der *Funktion* $f$ mit $f(x) = \\ln(x)$ angeben",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-48",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Mit Umkehrfunktionen arbeiten",
+      "items": [
+        {
+          "id": "MA-49-1-285",
+          "num": "(6)",
+          "text": "*Definitionsmengen* und *Wertemengen* von *Funktionen* bestimmen und den Zusammenhang zwischen der *Wertemenge* einer *Funktion* und der *Definitionsmenge* ihrer *Umkehrfunktion* erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-49-2-285",
+          "num": "(7)",
+          "text": "die strenge *Monotonie* einer *Funktion* verwenden, um ihre Umkehrbarkeit nachzuweisen, und die Nichtumkehrbarkeit einer *Funktion* anhand ihrer charakteristischen Eigenschaften begründen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-49-3-285",
+          "num": "(8)",
+          "text": "zu einer gegebenen umkehrbaren *Funktion* den *Term* ihrer *Umkehrfunktion* bestimmen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-49",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Mit zusammengesetzten Funktionen umgehen",
+      "items": [
+        {
+          "id": "MA-50-1-285",
+          "num": "(9)",
+          "text": "*Funktionen verketten* und *Verkettungen* von *Funktionen* erkennen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-50-2-285",
+          "num": "(10)",
+          "text": "die *Graphen* von *Funktionen* in einfachen Fällen auf *waagrechte* und *senkrechte Asymptoten* und *Nullstellen* untersuchen, deren *Funktionsterm* als *Quotient* zuvor behandelter Funktionstypen gebildet werden kann",
+          "pRefs": []
+        },
+        {
+          "id": "MA-50-3-285",
+          "num": "(11)",
+          "text": "*Graphen* von zusammengesetzten *Funktionen* (*Summe*, *Produkt*, *Verkettung*) untersuchen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-50",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Differentialrechnung anwenden",
+      "items": [
+        {
+          "id": "MA-51-1-285",
+          "num": "(12)",
+          "text": "Extremwertprobleme mit Nebenbedingungen lösen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-51-2-285",
+          "num": "(13)",
+          "text": "einen *Funktionsterm* zu gegebenen Eigenschaften eines *Graphen* ermitteln",
+          "pRefs": []
+        },
+        {
+          "id": "MA-51-3-285",
+          "num": "(14)",
+          "text": "bei *Funktionenscharen* einzelne Fragestellungen zu Eigenschaften ihrer *Graphen* oder zu Zusammenhängen zwischen den *Graphen* untersuchen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-51",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Die Grundidee der Integralrechnung verstehen und mit Integralen umgehen",
+      "items": [
+        {
+          "id": "MA-52-1-285",
+          "num": "(15)",
+          "text": "den *Wert* des *bestimmten Integrals* als orientierten *Flächeninhalt* und als Bestandsveränderung erklären",
+          "pRefs": []
+        },
+        {
+          "id": "MA-52-2-285",
+          "num": "(16)",
+          "text": "*Funktionen* aus ihren *Änderungsraten* rekonstruieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-52-3-285",
+          "num": "(17)",
+          "text": "den *Bestand* aus Anfangsbestand und *Änderungsraten* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-52-4-285",
+          "num": "(18)",
+          "text": "den Inhalt des *Hauptsatzes der Differential- und Integralrechnung* angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-52-5-285",
+          "num": "(19)",
+          "text": "die Begriffe *Integralfunktion* und *Stammfunktion* gegeneinander abgrenzen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-52-6-285",
+          "num": "(20)",
+          "text": "vom *Graphen* der *Funktion* auf den *Graphen* einer *Stammfunktion* schließen und umgekehrt",
+          "pRefs": []
+        },
+        {
+          "id": "MA-52-7-285",
+          "num": "(21)",
+          "text": "den *Hauptsatz der Differential- und Integralrechnung* in Begründungszusammenhängen, zum Beispiel zum Nachweis der Linearität des *Integrals*, nutzen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-52-8-285",
+          "num": "(22)",
+          "text": "die Linearität des *Integrals* anschaulich begründen und rechenökonomisch nutzen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-52",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Hypothesen bei binomialverteilten Zufallsgrößen testen",
+      "items": [
+        {
+          "id": "MA-53-1-285",
+          "num": "(1)",
+          "text": "das Argumentationsmuster erläutern, das dem Testen von *Hypothesen* zugrunde liegt",
+          "pRefs": []
+        },
+        {
+          "id": "MA-53-2-285",
+          "num": "(2)",
+          "text": "eine *Nullhypothese* so formulieren, dass sie der Zielsetzung des Tests entspricht",
+          "pRefs": []
+        },
+        {
+          "id": "MA-53-3-285",
+          "num": "(3)",
+          "text": "*Ablehnungsbereich* und *Irrtumswahrscheinlichkeit* an einem *Histogramm* erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-53-4-285",
+          "num": "(4)",
+          "text": "*ein-* und *zweiseitige Hypothesentests* durchführen und den *Ablehnungsbereich*, die *Entscheidungsregel* und die *Irrtumswahrscheinlichkeit* angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-53-5-285",
+          "num": "(5)",
+          "text": "*Signifikanzniveau* und *Irrtumswahrscheinlichkeit* gegeneinander abgrenzen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-53-6-285",
+          "num": "(6)",
+          "text": "*Fehler erster* und *zweiter Art* im Kontext eines *Hypothesentests* erläutern",
+          "pRefs": []
+        },
+        {
+          "id": "MA-53-7-285",
+          "num": "(7)",
+          "text": "den Einfluss des *Stichprobenumfangs* auf die *Wahrscheinlichkeiten* für den *Fehler erster Art* (das Risiko erster Art) und für den *Fehler zweiter Art* (das Risiko zweiter Art) angeben",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-53",
+      "subject": "Mathematik",
+      "level": "3.4 Klassen 11/12 (Leistungsfach)",
+      "title": "Mit Normalverteilungen umgehen",
+      "items": [
+        {
+          "id": "MA-54-1-285",
+          "num": "(8)",
+          "text": "den Unterschied zwischen *diskreten* und *stetigen Zufallsgrößen* erläutern, insbesondere am Beispiel *binomial-* und *normalverteilter Zufallsgrößen*",
+          "pRefs": []
+        },
+        {
+          "id": "MA-54-2-285",
+          "num": "(9)",
+          "text": "die *Dichtefunktion* einer *normalverteilten Zufallsgröße* mithilfe von *Erwartungswert* und *Standardabweichung* angeben und die zugehörige *Glockenkurve* skizzieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-54-3-285",
+          "num": "(10)",
+          "text": "stochastische Situationen untersuchen, die zu annähernd *normalverteilten Zufallsgrößen* gehören, und *Wahrscheinlichkeiten* berechnen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-54",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Den natürlichen Logarithmus nutzen",
+      "items": [
+        {
+          "id": "MA-55-1-285",
+          "num": "(1)",
+          "text": "den *natürlichen Logarithmus* einer Zahl als *Lösung* einer *Exponentialgleichung* verwenden",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-55",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Weitere Ableitungsregeln anwenden",
+      "items": [
+        {
+          "id": "MA-56-1-285",
+          "num": "(2)",
+          "text": "die *Produktregel* zum Ableiten von *Funktionstermen* verwenden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-56-2-285",
+          "num": "(3)",
+          "text": "die *Kettenregel* zum Ableiten von *Funktionstermen* verwenden, bei denen die innere *Funktion* eine *lineare Funktion* ist",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-56",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Integrationsregeln verwenden und Integrale berechnen",
+      "items": [
+        {
+          "id": "MA-57-1-285",
+          "num": "(4)",
+          "text": "die *Potenzregel*, die Regel für konstanten Faktor, die *Summenregel* sowie das Verfahren der linearen *Substitution* für die Bestimmung einer *Stammfunktion* verwenden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-57-2-285",
+          "num": "(5)",
+          "text": "*Stammfunktionsterme* zu den *Funktionstermen* $\\sin(x), \\cos(x), e^x, \\frac{1}{x}$ angeben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-57-3-285",
+          "num": "(6)",
+          "text": "den *Hauptsatz der Differential- und Integralrechnung* zur Berechnung von *bestimmten Integralen* nutzen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-57",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Produkte von Vektoren bilden",
+      "items": [
+        {
+          "id": "MA-58-1-285",
+          "num": "(7)",
+          "text": "das *Skalarprodukt* berechnen und bei Berechnungen nutzen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-58-2-285",
+          "num": "(8)",
+          "text": "das *Vektorprodukt* berechnen und bei Berechnungen nutzen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-58",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Lineare Gleichungssysteme untersuchen",
+      "items": [
+        {
+          "id": "MA-59-1-285",
+          "num": "(9)",
+          "text": "das *Gaußverfahren*, auch in Matrixschreibweise, auf *lineare Gleichungssysteme* ohne Parameter bis zur Stufenform anwenden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-59-2-285",
+          "num": "(10)",
+          "text": "die Lösungsvielfalt *linearer Gleichungssysteme* ohne Parameter angeben und im Falle eindeutiger Lösbarkeit deren *Lösung* bestimmen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-59",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Winkelweiten, Abstände und Flächeninhalte in kartesischen Koordinatensystemen berechnen",
+      "items": [
+        {
+          "id": "MA-60-1-285",
+          "num": "(1)",
+          "text": "die *Orthogonalität* zweier *Vektoren* mithilfe des *Skalarprodukts* überprüfen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-60-2-285",
+          "num": "(2)",
+          "text": "*Winkelweiten* mithilfe des *Skalarprodukts* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-60-3-285",
+          "num": "(3)",
+          "text": "*Schnittwinkel* zwischen geometrischen Objekten (*Geraden* und *Ebenen*) bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-60-4-285",
+          "num": "(4)",
+          "text": "den *Abstand* zwischen den geometrischen Objekten *Punkt* und *Ebene* ermitteln",
+          "pRefs": []
+        },
+        {
+          "id": "MA-60-5-285",
+          "num": "(5)",
+          "text": "das *Vektorprodukt* zum Ermitteln von *Flächeninhalten* anwenden",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-60",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Das Integral nutzen",
+      "items": [
+        {
+          "id": "MA-61-1-285",
+          "num": "(6)",
+          "text": "das *bestimmte Integral* mithilfe eines Grenzprozesses anschaulich beschreiben und geometrisch deuten",
+          "pRefs": []
+        },
+        {
+          "id": "MA-61-2-285",
+          "num": "(7)",
+          "text": "*Flächeninhalte* zwischen *Graph* und *x-Achse* und zwischen zwei *Graphen* bestimmen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-61",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Produkte von Vektoren geometrisch nutzen",
+      "items": [
+        {
+          "id": "MA-62-1-285",
+          "num": "(1)",
+          "text": "das *Skalarprodukt* und das *Vektorprodukt* geometrisch deuten",
+          "pRefs": []
+        },
+        {
+          "id": "MA-62-2-285",
+          "num": "(2)",
+          "text": "einen gemeinsamen *orthogonalen Vektor* zu zwei *Vektoren* bestimmen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-62",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Vektorielle Darstellungen zur Beschreibung des Anschauungsraumes verwenden",
+      "items": [
+        {
+          "id": "MA-63-1-285",
+          "num": "(3)",
+          "text": "*Ebenen* mithilfe von *Spurpunkten* und *Spurgeraden* im *Schrägbild* eines *Koordinatensystems* veranschaulichen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-63-2-285",
+          "num": "(4)",
+          "text": "*Ebenen* mithilfe einer *Parameterdarstellung* und einer *Koordinatengleichung* analytisch beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-63-3-285",
+          "num": "(5)",
+          "text": "eine *Parameterdarstellung* einer *Ebene* in eine *Koordinatengleichung* umrechnen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-63-4-285",
+          "num": "(6)",
+          "text": "die Lagebeziehung zwischen einer *Geraden* und einer *Ebene* untersuchen und gegebenenfalls deren *Schnittpunkt* rechnerisch bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-63-5-285",
+          "num": "(7)",
+          "text": "die Lagebeziehung zwischen zwei *Ebenen* erkennen und begründen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-63-6-285",
+          "num": "(8)",
+          "text": "Problemstellungen, wie zum Beispiel *Spiegelung* eines *Punktes* an einer *Ebene*, Flächeninhalts- und Volumenberechnungen bearbeiten, sowie geradlinige Bewegungen untersuchen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-63",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Mit der natürlichen Exponentialfunktion umgehen",
+      "items": [
+        {
+          "id": "MA-64-1-285",
+          "num": "(1)",
+          "text": "die besondere Bedeutung der *Basis* $e$ bei *Exponentialfunktionen* beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-64-2-285",
+          "num": "(2)",
+          "text": "charakteristische Eigenschaften der *Funktion* $f$ mit $f(x) = e^x$ beschreiben und deren *Graph* mit dessen *waagrechter Asymptote* skizzieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-64-3-285",
+          "num": "(3)",
+          "text": "die *Ableitungsfunktion* und eine *Stammfunktion* der *Funktion* $f$ mit $f(x) = e^x$ angeben",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-64",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Mit zusammengesetzten Funktionen umgehen",
+      "items": [
+        {
+          "id": "MA-65-1-285",
+          "num": "(4)",
+          "text": "*Verkettungen* von *Funktionen* erkennen, falls die innere *Funktion* eine *lineare Funktion* ist",
+          "pRefs": []
+        },
+        {
+          "id": "MA-65-2-285",
+          "num": "(5)",
+          "text": "*Graphen* von zusammengesetzten *Funktionen* (*Summe*, *Produkt*, *Verkettung* mit linearer innerer *Funktion*) untersuchen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-65",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Differentialrechnung anwenden",
+      "items": [
+        {
+          "id": "MA-66-1-285",
+          "num": "(6)",
+          "text": "Extremwerte auch in außermathematischen Sachzusammenhängen bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-66-2-285",
+          "num": "(7)",
+          "text": "einen *Funktionsterm* ermitteln, falls dieser durch die Eigenschaften eines *Graphen* eindeutig festgelegt ist",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-66",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Die Grundidee der Integralrechnung verstehen und mit Integralen umgehen",
+      "items": [
+        {
+          "id": "MA-67-1-285",
+          "num": "(8)",
+          "text": "den *Wert* des *bestimmten Integrals* als orientierten *Flächeninhalt* und als Bestandsveränderung deuten",
+          "pRefs": []
+        },
+        {
+          "id": "MA-67-2-285",
+          "num": "(9)",
+          "text": "*Funktionen* aus ihren *Änderungsraten* rekonstruieren",
+          "pRefs": []
+        },
+        {
+          "id": "MA-67-3-285",
+          "num": "(10)",
+          "text": "den *Bestand* aus Anfangsbestand und *Änderungsraten* bestimmen",
+          "pRefs": []
+        },
+        {
+          "id": "MA-67-4-285",
+          "num": "(11)",
+          "text": "den *Hauptsatz der Differential- und Integralrechnung* anwenden",
+          "pRefs": []
+        },
+        {
+          "id": "MA-67-5-285",
+          "num": "(12)",
+          "text": "vom *Graphen* der *Funktion* auf den *Graphen* einer *Stammfunktion* schließen und umgekehrt",
+          "pRefs": []
+        },
+        {
+          "id": "MA-67-6-285",
+          "num": "(13)",
+          "text": "die Linearität des *Integrals* anschaulich begründen und rechenökonomisch nutzen",
+          "pRefs": []
+        }
+      ]
+    },
+    {
+      "id": "bp-mathematik-1793466811285-67",
+      "subject": "Mathematik",
+      "level": "3.5 Klassen 11/12 (Basisfach)",
+      "title": "Mit Normalverteilungen umgehen",
+      "items": [
+        {
+          "id": "MA-68-1-285",
+          "num": "(1)",
+          "text": "den Unterschied zwischen *diskreten* und *stetigen Zufallsgrößen* am Beispiel *binomial-* und *normalverteilter Zufallsgrößen* beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-68-2-285",
+          "num": "(2)",
+          "text": "den Zusammenhang der Kenngrößen *Erwartungswert* und *Standardabweichung* einer *Normalverteilung* und der zugehörigen *Glockenkurve* beschreiben",
+          "pRefs": []
+        },
+        {
+          "id": "MA-68-3-285",
+          "num": "(3)",
+          "text": "stochastische Situationen untersuchen, die zu annähernd *normalverteilten Zufallsgrößen* gehören, und *Wahrscheinlichkeiten* berechnen",
+          "pRefs": []
+        }
+      ]
+    }
+  ]
+}
